@@ -2642,20 +2642,20 @@
       "id": "com.willinux.tvh.app",
       "title": "WebOS TVHeadend Client",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.willinux.tvh.app.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/willinuX-code/webos-tvheadend/releases/download/0.8.4/com.willinux.tvh.app.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/willinuX-code/webos-tvheadend/releases/download/v0.8.5/com.willinux.tvh.app.manifest.json",
       "manifest": {
         "id": "com.willinux.tvh.app",
-        "version": "0.8.4",
+        "version": "0.8.5",
         "type": "web",
         "title": "TVheadend Client",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.willinux.tvh.app.png",
-        "sourceUrl": "https://ghfast.top/https://github.com/willinuX-code/webos-tvheadend",
+        "sourceUrl": "https://ghfast.top/https://github.com/WillinuX-Code/webos-tvheadend",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/willinuX-code/webos-tvheadend/releases/download/0.8.4/com.willinux.tvh.app_0.8.4_all.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/willinuX-code/webos-tvheadend/releases/download/v0.8.5/com.willinux.tvh.app_0.8.5_all.ipk",
         "ipkHash": {
-          "sha256": "0f738475df2b78748ea4e7e52c0e046d51e380fba3fe66419346f34d5720f2f0"
+          "sha256": "ebe797fdbc641dcb6f85c3a43d013782a35d47eca31de683eda48f6c257e0757"
         },
-        "ipkSize": 1715254
+        "ipkSize": 1979356
       },
       "pool": "main",
       "category": "homemedia",
@@ -2663,7 +2663,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 86364,
+        "downloads": 86399,
         "stars": 45
       },
       "shortDescription": "Watch and record live TV from a TVHeadend server",
