@@ -2283,18 +2283,18 @@
       "manifestUrl": "https://stremio-origin.github.io/webos/api/apps/tv.stremioorigin.app/manifest.json",
       "manifest": {
         "id": "tv.stremioorigin.app",
-        "version": "1.2.0",
+        "version": "1.2.1",
         "type": "native",
         "title": "Stremio Origin",
         "appDescription": "A native app for Stremio addons, written in C. You bring the account and addons; it ships empty. 28 languages. Unofficial.",
         "iconUri": "https://repo.webosbrew.org/apps/icons/tv.stremioorigin.app.png",
         "sourceUrl": "https://ghfast.top/https://github.com/stremio-origin/webos",
         "rootRequired": false,
-        "ipkUrl": "https://stremio-origin.github.io/webos/tv.stremioorigin.app_1.2.0_arm.ipk",
+        "ipkUrl": "https://stremio-origin.github.io/webos/tv.stremioorigin.app_1.2.1_arm.ipk",
         "ipkHash": {
-          "sha256": "76575e096afd5163f736faf33ae93409d57a16a84ee4b6fcad93fff8999cd3e5"
+          "sha256": "c67fd17c3e72a0a11a8f5c65a706a32520ebd50a0d0a4027ef3e69ffb0e971f4"
         },
-        "ipkSize": 9867596
+        "ipkSize": 9867452
       },
       "pool": "main",
       "category": "streaming",
