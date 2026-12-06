@@ -1,9 +1,9 @@
 {
   "paging": {
     "page": 1,
-    "count": 68,
+    "count": 72,
     "maxPage": 1,
-    "itemsTotal": 68,
+    "itemsTotal": 72,
     "prevUrl": null,
     "nextUrl": null
   },
@@ -34,7 +34,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 4091,
+        "downloads": 4139,
         "stars": 0
       },
       "shortDescription": "The classic 2048 puzzle game, played with the remote",
@@ -77,7 +77,7 @@
         }
       ],
       "stats": {
-        "downloads": 86078,
+        "downloads": 86159,
         "stars": 35
       },
       "shortDescription": "Technical Demo for SpaceCadetPinball",
@@ -135,7 +135,7 @@
         }
       ],
       "stats": {
-        "downloads": 43937,
+        "downloads": 44041,
         "stars": 34
       },
       "shortDescription": "Aerial custom webOS Screensaver",
@@ -186,11 +186,99 @@
         }
       ],
       "stats": {
-        "downloads": 10556,
+        "downloads": 10639,
         "stars": 1
       },
       "shortDescription": "Screensaver with 190+ aerial videos, adjustable texts and custom fonts",
       "fullDescriptionUrl": "apps/org.rchalaaa.webos.custom-screensaver/full_description.html"
+    },
+    {
+      "id": "io.github.haydengriffin.afterglow",
+      "title": "Afterglow",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.haydengriffin.afterglow.png",
+      "manifestUrl": "https://ghfast.top/https://github.com/HaydenGriffin/afterglow/releases/download/v1.6.1/io.github.haydengriffin.afterglow.manifest.json",
+      "manifest": {
+        "id": "io.github.haydengriffin.afterglow",
+        "version": "1.6.1",
+        "type": "web",
+        "title": "Afterglow",
+        "appDescription": "Music Assistant TV companion: MilkDrop visuals, artwork, lyrics and playback",
+        "sourceUrl": "https://ghfast.top/https://github.com/HaydenGriffin/afterglow",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.haydengriffin.afterglow.png",
+        "rootRequired": false,
+        "ipkUrl": "https://ghfast.top/https://github.com/HaydenGriffin/afterglow/releases/download/v1.6.1/io.github.haydengriffin.afterglow_1.6.1_all.ipk",
+        "ipkHash": {
+          "sha256": "2f33a8e6e5524fef4921674f5160d58c9345cd217d4e8492fe28595bcb574ea1"
+        },
+        "ipkSize": 809338
+      },
+      "pool": "main",
+      "category": "multimedia",
+      "requirements": {
+        "webosRelease": ">=5.0"
+      },
+      "screenshots": [
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/lyrics.jpg",
+          "caption": "Lyrics view, with word-by-word karaoke",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/album.jpg",
+          "caption": "Album view",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/visuals-track.jpg",
+          "caption": "MilkDrop visuals with the track card",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/controls.jpg",
+          "caption": "Playback controls over the visuals",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/search.jpg",
+          "caption": "Searching the Music Assistant library",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/queue.jpg",
+          "caption": "The queue, the speaker it plays on and playback options",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/idle.jpg",
+          "caption": "The idle poster while the music is paused",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/settings.jpg",
+          "caption": "Settings",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/HaydenGriffin/afterglow/main/docs/screenshots/sign-in.jpg",
+          "caption": "Signing in to Music Assistant on first launch",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "stats": {
+        "downloads": 16,
+        "stars": 2
+      },
+      "shortDescription": "Music Assistant TV companion: MilkDrop visuals, artwork, lyrics and playback",
+      "fullDescriptionUrl": "apps/io.github.haydengriffin.afterglow/full_description.html"
     },
     {
       "id": "com.amazoff.patcher",
@@ -215,7 +303,7 @@
       "pool": "main",
       "category": "multimedia",
       "stats": {
-        "downloads": 19315,
+        "downloads": 19407,
         "stars": 49
       },
       "shortDescription": "Amazon Prime Video Patcher",
@@ -247,7 +335,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 95609,
+        "downloads": 95907,
         "stars": 40
       },
       "shortDescription": "Keeps your Developer Mode session token refreshed automatically",
@@ -305,7 +393,7 @@
         }
       ],
       "stats": {
-        "downloads": 16806,
+        "downloads": 16848,
         "stars": 174
       },
       "shortDescription": "Bilibili client for webOS TV",
@@ -334,7 +422,7 @@
       "pool": "main",
       "category": "utility",
       "stats": {
-        "downloads": 14750,
+        "downloads": 14780,
         "stars": 7
       },
       "shortDescription": "Laugh in the face of the settings and disable Bluetooth anyway!",
@@ -366,7 +454,7 @@
         "webosRelease": ">=7.0"
       },
       "stats": {
-        "downloads": 16350,
+        "downloads": 16394,
         "stars": 72
       },
       "shortDescription": "Jellyfin client for LG webOS TVs, built with Enact Sandstone.",
@@ -411,7 +499,7 @@
         }
       ],
       "stats": {
-        "downloads": 22852,
+        "downloads": 22870,
         "stars": 19
       },
       "shortDescription": "media.ccc.de library application (EXPERIMENTAL)",
@@ -460,7 +548,7 @@
         }
       ],
       "stats": {
-        "downloads": 50687,
+        "downloads": 50724,
         "stars": 15
       },
       "shortDescription": "Technical Demo for Chocolate Doom",
@@ -524,8 +612,8 @@
         }
       ],
       "stats": {
-        "downloads": 12812,
-        "stars": 54
+        "downloads": 13354,
+        "stars": 55
       },
       "shortDescription": "Chromium 151 with the full Chrome interface, made for the TV",
       "fullDescriptionUrl": "apps/io.github.sarahahzub.chromium/full_description.html"
@@ -557,7 +645,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 125932,
+        "downloads": 126016,
         "stars": 99
       },
       "shortDescription": "Unofficial Crunchyroll app for WebOS TV",
@@ -621,7 +709,7 @@
         }
       ],
       "stats": {
-        "downloads": 38535,
+        "downloads": 38578,
         "stars": 23
       },
       "shortDescription": "Unofficial Crunchyroll app for LG Smart TVs.",
@@ -664,7 +752,7 @@
         }
       ],
       "stats": {
-        "downloads": 59256,
+        "downloads": 59299,
         "stars": 23
       },
       "shortDescription": "The last custom webOS Screensaver you will ever need",
@@ -696,7 +784,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 3514,
+        "downloads": 3523,
         "stars": 6
       },
       "shortDescription": "Native decoder benchmark for rooted LG webOS TVs.",
@@ -766,7 +854,7 @@
         }
       ],
       "stats": {
-        "downloads": 3429,
+        "downloads": 3452,
         "stars": 1
       },
       "shortDescription": "DecoTV client for webOS \u2014 self-hosted server required",
@@ -796,7 +884,7 @@
       "pool": "main",
       "category": "game",
       "stats": {
-        "downloads": 13059,
+        "downloads": 13171,
         "stars": 21
       },
       "shortDescription": "The worldwide smash hit game Fruit Ninja is now available on webOS (unofficial)!",
@@ -850,7 +938,7 @@
         }
       ],
       "stats": {
-        "downloads": 2117,
+        "downloads": 2132,
         "stars": 0
       },
       "shortDescription": "The classic Android Froyo 3D photo gallery, for photos on a USB drive",
@@ -902,7 +990,7 @@
         }
       ],
       "stats": {
-        "downloads": 4513,
+        "downloads": 4715,
         "stars": 12
       },
       "shortDescription": "Choose which app opens when you press Home",
@@ -960,8 +1048,8 @@
         }
       ],
       "stats": {
-        "downloads": 312,
-        "stars": 11
+        "downloads": 614,
+        "stars": 14
       },
       "shortDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
       "fullDescriptionUrl": "apps/com.github.pbalazaar.homeplus/full_description.html"
@@ -997,8 +1085,8 @@
         }
       ],
       "stats": {
-        "downloads": 752001,
-        "stars": 1860
+        "downloads": 752911,
+        "stars": 1861
       },
       "shortDescription": "webOS Homebrew installer",
       "featured": true,
@@ -1034,7 +1122,7 @@
         }
       ],
       "stats": {
-        "downloads": 61669,
+        "downloads": 61675,
         "stars": 9
       },
       "shortDescription": "Repairs and updates a broken Homebrew Channel installation",
@@ -1066,7 +1154,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 56815,
+        "downloads": 56867,
         "stars": 63
       },
       "shortDescription": "HyperHDR for WebOS",
@@ -1098,7 +1186,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 43404,
+        "downloads": 43423,
         "stars": 15
       },
       "shortDescription": "Hyperion.NG for WebOS",
@@ -1127,7 +1215,7 @@
       "pool": "main",
       "category": "screensaver",
       "stats": {
-        "downloads": 4628,
+        "downloads": 4651,
         "stars": 3
       },
       "shortDescription": "GIF screensaver for rooted LG webOS TVs",
@@ -1170,7 +1258,7 @@
         }
       ],
       "stats": {
-        "downloads": 78277,
+        "downloads": 78325,
         "stars": 385
       },
       "shortDescription": "SDL2-based Steam Link client for webOS TV",
@@ -1202,11 +1290,87 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 8100,
+        "downloads": 8133,
         "stars": 68
       },
       "shortDescription": "Browse your self-hosted Immich photo and video library on webOS TV.",
       "fullDescriptionUrl": "apps/com.immich.webos/full_description.html"
+    },
+    {
+      "id": "com.cgbeaulieu.immichlite",
+      "title": "immich lite",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.cgbeaulieu.immichlite.png",
+      "manifestUrl": "https://ghfast.top/https://github.com/cgbeaulieu/immich-lite/releases/download/v0.3.2/com.cgbeaulieu.immichlite.manifest.json",
+      "manifest": {
+        "id": "com.cgbeaulieu.immichlite",
+        "version": "0.3.2",
+        "type": "web",
+        "title": "immich lite",
+        "appDescription": "Your immich photos and videos on older LG TVs (webOS 3 and 4).",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.cgbeaulieu.immichlite.png",
+        "sourceUrl": "https://ghfast.top/https://github.com/cgbeaulieu/immich-lite",
+        "rootRequired": false,
+        "ipkUrl": "https://ghfast.top/https://github.com/cgbeaulieu/immich-lite/releases/download/v0.3.2/com.cgbeaulieu.immichlite.ipk",
+        "ipkHash": {
+          "sha256": "24ae6c6864be94c95dcf75442422bcb4ebd05d8352ad8617ad2863f7f65e5b5e"
+        },
+        "ipkSize": 70488
+      },
+      "pool": "main",
+      "category": "multimedia",
+      "requirements": {
+        "webosRelease": ">=3.0"
+      },
+      "screenshots": [
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/cgbeaulieu/immich-lite/main/docs/screenshots/timeline.jpg",
+          "caption": "Photo timeline",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/cgbeaulieu/immich-lite/main/docs/screenshots/explore.jpg",
+          "caption": "Explore, with On this day and People",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/cgbeaulieu/immich-lite/main/docs/screenshots/viewer.jpg",
+          "caption": "Full screen viewer",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/cgbeaulieu/immich-lite/main/docs/screenshots/details.jpg",
+          "caption": "Photo details",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/cgbeaulieu/immich-lite/main/docs/screenshots/map.jpg",
+          "caption": "Map",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/cgbeaulieu/immich-lite/main/docs/screenshots/slideshow.jpg",
+          "caption": "Slideshow",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "url": "https://ghfast.top/https://raw.githubusercontent.com/cgbeaulieu/immich-lite/main/docs/screenshots/signin.jpg",
+          "caption": "Sign in with your phone",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "stats": {
+        "downloads": 38,
+        "stars": 1
+      },
+      "shortDescription": "Your immich photos and videos on older LG TVs (webOS 3 and 4).",
+      "fullDescriptionUrl": "apps/com.cgbeaulieu.immichlite/full_description.html"
     },
     {
       "id": "com.seeky91.immichtv",
@@ -1285,7 +1449,7 @@
         }
       ],
       "stats": {
-        "downloads": 8376,
+        "downloads": 8396,
         "stars": 46
       },
       "shortDescription": "Read-only Immich photo & video client for LG webOS TVs",
@@ -1317,7 +1481,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 111496,
+        "downloads": 111591,
         "stars": 892
       },
       "shortDescription": "A webOS client to connect to a Jellyfin Server instance and stream media.",
@@ -1349,7 +1513,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 13,
+        "downloads": 35,
         "stars": 1
       },
       "shortDescription": "Multi-user Jellyfin client with profile switcher and PIN protection",
@@ -1407,7 +1571,7 @@
         }
       ],
       "stats": {
-        "downloads": 1984,
+        "downloads": 2048,
         "stars": 6
       },
       "shortDescription": "Watch Kick livestreams on your LG webOS TV. Unofficial.",
@@ -1472,7 +1636,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 23930,
+        "downloads": 24019,
         "stars": 12
       },
       "shortDescription": "LG App Update Blocker - Let you run apps without being forced to update",
@@ -1501,7 +1665,7 @@
       "pool": "main",
       "category": "utility",
       "stats": {
-        "downloads": 73506,
+        "downloads": 73620,
         "stars": 111
       },
       "shortDescription": "LG Input Hook - Button remapper for TV remotes",
@@ -1541,7 +1705,7 @@
         }
       ],
       "stats": {
-        "downloads": 21175,
+        "downloads": 21408,
         "stars": 94
       },
       "shortDescription": "Switches off LG TV surveillance: ad delivery, ACR and always-on voice capture.",
@@ -1581,8 +1745,8 @@
         }
       ],
       "stats": {
-        "downloads": 30703,
-        "stars": 514
+        "downloads": 30814,
+        "stars": 516
       },
       "shortDescription": "Native Jellyfin client for WebOS",
       "fullDescriptionUrl": "apps/org.litefin.app/full_description.html"
@@ -1639,8 +1803,8 @@
         }
       ],
       "stats": {
-        "downloads": 13715,
-        "stars": 478
+        "downloads": 13965,
+        "stars": 483
       },
       "shortDescription": "A remote-first native launcher for rooted LG webOS TVs.",
       "fullDescriptionUrl": "apps/com.ecklf.luma/full_description.html"
@@ -1727,7 +1891,7 @@
         }
       ],
       "stats": {
-        "downloads": 35028,
+        "downloads": 35160,
         "stars": 509
       },
       "shortDescription": "Moonfin is an enhanced Jellyfin client for LG Smart TVs supporting webOS 3+",
@@ -1757,7 +1921,7 @@
       "category": "game",
       "detailIconUri": "https://ghfast.top/https://raw.githubusercontent.com/mariotaku/moonlight-tv/main/res/moonlight_320.png",
       "stats": {
-        "downloads": 322024,
+        "downloads": 322678,
         "stars": 1562
       },
       "shortDescription": "Open Source NVIDIA GameStream Client",
@@ -1812,11 +1976,43 @@
         }
       ],
       "stats": {
-        "downloads": 520,
-        "stars": 35
+        "downloads": 610,
+        "stars": 37
       },
       "shortDescription": "A native Jellyfin client for LG webOS TVs, played by the TV's own decoder",
       "fullDescriptionUrl": "apps/com.sostk.nativejelly/full_description.html"
+    },
+    {
+      "id": "com.cheerchen.navidromestage",
+      "title": "Navidrome Stage",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.cheerchen.navidromestage.png",
+      "manifestUrl": "https://ghfast.top/https://github.com/CheerChen/navidrome-stage-webos/releases/download/v0.8.4/com.cheerchen.navidromestage.manifest.json",
+      "manifest": {
+        "id": "com.cheerchen.navidromestage",
+        "version": "0.8.4",
+        "type": "web",
+        "title": "Navidrome Stage",
+        "appDescription": "Full-screen lyric visualizer for webOS \u2014 self-hosted Navidrome server required",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.cheerchen.navidromestage.png",
+        "sourceUrl": "https://ghfast.top/https://github.com/CheerChen/navidrome-stage-webos",
+        "rootRequired": false,
+        "ipkUrl": "https://ghfast.top/https://github.com/CheerChen/navidrome-stage-webos/releases/download/v0.8.4/com.cheerchen.navidromestage_0.8.4_all.ipk",
+        "ipkHash": {
+          "sha256": "132cd1957c5b4d7140f8f988c811ccd97008648ca4fdde4fac7fcf56928ce99c"
+        },
+        "ipkSize": 16272840
+      },
+      "pool": "main",
+      "category": "multimedia",
+      "requirements": {
+        "webosRelease": ">=7.0"
+      },
+      "stats": {
+        "downloads": 35,
+        "stars": 0
+      },
+      "shortDescription": "Full-screen lyric visualizer for webOS \u2014 self-hosted Navidrome server required",
+      "fullDescriptionUrl": "apps/com.cheerchen.navidromestage/full_description.html"
     },
     {
       "id": "com.ocenfin.app",
@@ -1901,7 +2097,7 @@
         }
       ],
       "stats": {
-        "downloads": 3498,
+        "downloads": 3538,
         "stars": 31
       },
       "shortDescription": "Jellyfin client for webOS",
@@ -1933,7 +2129,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 9468,
+        "downloads": 9522,
         "stars": 9
       },
       "shortDescription": "Opens webOS hidden service menus (inStart, ezAdjust) over the current app",
@@ -1962,7 +2158,7 @@
       "pool": "main",
       "category": "game",
       "stats": {
-        "downloads": 12235,
+        "downloads": 12257,
         "stars": 4
       },
       "shortDescription": "Technical Demo for OpenTTD",
@@ -1994,7 +2190,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 64120,
+        "downloads": 64181,
         "stars": 433
       },
       "shortDescription": "Hyperion Sender App - Ambilight for WebOS",
@@ -2023,7 +2219,7 @@
       "pool": "main",
       "category": "amblight",
       "stats": {
-        "downloads": 22491,
+        "downloads": 22503,
         "stars": 1
       },
       "shortDescription": "Movies - RakutenTV button",
@@ -2083,8 +2279,8 @@
         }
       ],
       "stats": {
-        "downloads": 15890,
-        "stars": 1325
+        "downloads": 15999,
+        "stars": 1326
       },
       "shortDescription": "A fast, native Plex client for LG webOS TVs \u2014 no browser",
       "fullDescriptionUrl": "apps/com.beb.plxnative/full_description.html"
@@ -2142,7 +2338,7 @@
         }
       ],
       "stats": {
-        "downloads": 5754,
+        "downloads": 5779,
         "stars": 43
       },
       "shortDescription": "Punktfunk \u2014 low-latency desktop/game streaming client",
@@ -2206,7 +2402,7 @@
         }
       ],
       "stats": {
-        "downloads": 6441,
+        "downloads": 6529,
         "stars": 7
       },
       "shortDescription": "Open-source M3U player with EPG, catch-up playback and remote-friendly controls.",
@@ -2235,7 +2431,7 @@
       "pool": "main",
       "category": "game",
       "stats": {
-        "downloads": 120025,
+        "downloads": 120126,
         "stars": 49
       },
       "shortDescription": "Emulation frontend",
@@ -2289,7 +2485,7 @@
         }
       ],
       "stats": {
-        "downloads": 862,
+        "downloads": 879,
         "stars": 6
       },
       "shortDescription": "Classic adventure game engine",
@@ -2321,7 +2517,7 @@
         "webosRelease": ">=7.0"
       },
       "stats": {
-        "downloads": 5682,
+        "downloads": 5698,
         "stars": 18
       },
       "shortDescription": "Cinema-style Music Assistant player with album-art theming",
@@ -2350,7 +2546,7 @@
       "pool": "main",
       "category": "streaming",
       "stats": {
-        "downloads": 9013,
+        "downloads": 9037,
         "stars": 5
       },
       "shortDescription": "SmartTwitchTV wrapper app for webOS with hosted compatibility bridge",
@@ -2382,7 +2578,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 18566,
+        "downloads": 18584,
         "stars": 11
       },
       "shortDescription": "Force the TV sound mode to stay on the one you want",
@@ -2414,7 +2610,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 41094,
+        "downloads": 41104,
         "stars": 5
       },
       "shortDescription": "Minimal streaming.media.ccc.de player application (EXPERIMENTAL)",
@@ -2474,11 +2670,43 @@
         "webosRelease": ">=7.0"
       },
       "stats": {
-        "downloads": 10963,
+        "downloads": 10983,
         "stars": 7
       },
       "shortDescription": "A web-based Subsonic music player.",
       "fullDescriptionUrl": "apps/com.subsonic.player/full_description.html"
+    },
+    {
+      "id": "com.tikwok.tv.ezq",
+      "title": "TikWok TV",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.tikwok.tv.ezq.png",
+      "manifestUrl": "https://ghfast.top/https://github.com/EZQ-ER/TikWok-TV/releases/download/Stable/com.tikwok.tv.ezq.manifest.json",
+      "manifest": {
+        "id": "com.tikwok.tv.ezq",
+        "version": "8.0.2",
+        "type": "web",
+        "title": "TikWok TV",
+        "appDescription": "TikWok TV - unofficial third-party short video viewer",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.tikwok.tv.ezq.png",
+        "sourceUrl": "https://ghfast.top/https://github.com/EZQ-ER/TikWok-TV",
+        "rootRequired": false,
+        "ipkUrl": "https://ghfast.top/https://github.com/EZQ-ER/TikWok-TV/releases/download/Stable/TikWok_TV_8.0.2.ipk",
+        "ipkHash": {
+          "sha256": "e9d0e4fb350e6ef3da383ba89473f015e7ace052a92f33a103f692eced8361af"
+        },
+        "ipkSize": 905426
+      },
+      "pool": "main",
+      "category": "multimedia",
+      "requirements": {
+        "webosRelease": ">=5.0"
+      },
+      "stats": {
+        "downloads": 14,
+        "stars": 0
+      },
+      "shortDescription": "TikWok TV - unofficial third-party short video viewer",
+      "fullDescriptionUrl": "apps/com.tikwok.tv.ezq/full_description.html"
     },
     {
       "id": "com.github.prijkes.tveroff",
@@ -2527,7 +2755,7 @@
         }
       ],
       "stats": {
-        "downloads": 412,
+        "downloads": 427,
         "stars": 0
       },
       "shortDescription": "Ad-free playback for the stock TVer app. One small file, no proxy, reversible.",
@@ -2566,7 +2794,7 @@
         }
       ],
       "stats": {
-        "downloads": 57347,
+        "downloads": 57484,
         "stars": 80
       },
       "shortDescription": "Modded Twitch app that hides ads and claims channel points",
@@ -2598,7 +2826,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 35190,
+        "downloads": 35212,
         "stars": 32
       },
       "shortDescription": "webOS VNC Server",
@@ -2630,7 +2858,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 24463,
+        "downloads": 24535,
         "stars": 19
       },
       "shortDescription": "OpenVPN Client with control UI.",
@@ -2662,7 +2890,7 @@
         "webosRelease": ">=4.5"
       },
       "stats": {
-        "downloads": 5772,
+        "downloads": 5787,
         "stars": 11
       },
       "shortDescription": "EGL/GLES/Wayland 64-bit bridge and userspace for webOS.",
@@ -2744,8 +2972,8 @@
         }
       ],
       "stats": {
-        "downloads": 11773,
-        "stars": 181
+        "downloads": 12006,
+        "stars": 182
       },
       "shortDescription": "IPTV player with M3U, Xtream, XMLTV EPG and catch-up.",
       "fullDescriptionUrl": "apps/com.lennylxx.iptv/full_description.html"
@@ -2776,7 +3004,7 @@
         "webosRelease": ">=1.0"
       },
       "stats": {
-        "downloads": 8524,
+        "downloads": 8558,
         "stars": 7
       },
       "shortDescription": "Native terminal for rooted TVs: run shell commands without a laptop",
@@ -2807,7 +3035,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 86731,
+        "downloads": 86772,
         "stars": 45
       },
       "shortDescription": "Watch and record live TV from a TVHeadend server",
@@ -2838,7 +3066,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 6601,
+        "downloads": 6672,
         "stars": 11
       },
       "shortDescription": "WireGuard VPN client for rooted TVs",
@@ -2870,7 +3098,7 @@
         "webosRelease": ">=7.0"
       },
       "stats": {
-        "downloads": 395,
+        "downloads": 415,
         "stars": 2
       },
       "shortDescription": "Keeps ethernet Wake-on-LAN working in standby indefinitely",
@@ -2912,7 +3140,7 @@
         }
       ],
       "stats": {
-        "downloads": 1059857,
+        "downloads": 1061194,
         "stars": 1625
       },
       "shortDescription": "YouTube TV app with ad blocking and SponsorBlock",
