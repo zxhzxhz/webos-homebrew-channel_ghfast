@@ -273,6 +273,10 @@
           "height": 900
         }
       ],
+      "stats": {
+        "downloads": 16,
+        "stars": 2
+      },
       "shortDescription": "Music Assistant TV companion: MilkDrop visuals, artwork, lyrics and playback",
       "fullDescriptionUrl": "apps/io.github.haydengriffin.afterglow/full_description.html"
     },
@@ -996,20 +1000,20 @@
       "id": "com.github.pbalazaar.homeplus",
       "title": "Home+",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.26.0/com.github.pbalazaar.homeplus.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.27.0/com.github.pbalazaar.homeplus.manifest.json",
       "manifest": {
         "id": "com.github.pbalazaar.homeplus",
-        "version": "0.26.0",
+        "version": "0.27.0",
         "type": "native",
         "title": "Home+",
         "appDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
         "sourceUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.26.0/com.github.pbalazaar.homeplus_0.26.0_all.ipk",
-        "ipkSize": 1037272,
+        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.27.0/com.github.pbalazaar.homeplus_0.27.0_all.ipk",
+        "ipkSize": 1043264,
         "ipkHash": {
-          "sha256": "b137d20dd542ca9f8694483fb12c7ca9dda84d2afa71009cf2b92234135667bf"
+          "sha256": "8ccc7ac0d3690c76ddcf2b9de60108602a852d6aa0c90527b0a12aa77ff78e15"
         }
       },
       "pool": "main",
@@ -1044,7 +1048,7 @@
         }
       ],
       "stats": {
-        "downloads": 763,
+        "downloads": 1063,
         "stars": 15
       },
       "shortDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
@@ -1361,6 +1365,10 @@
           "height": 1080
         }
       ],
+      "stats": {
+        "downloads": 38,
+        "stars": 1
+      },
       "shortDescription": "Your immich photos and videos on older LG TVs (webOS 3 and 4).",
       "fullDescriptionUrl": "apps/com.cgbeaulieu.immichlite/full_description.html"
     },
@@ -1503,6 +1511,10 @@
       "category": "homemedia",
       "requirements": {
         "webosRelease": ">=5.0"
+      },
+      "stats": {
+        "downloads": 35,
+        "stars": 1
       },
       "shortDescription": "Multi-user Jellyfin client with profile switcher and PIN protection",
       "fullDescriptionUrl": "apps/nl.timsas.jellyfin.multiuser/full_description.html"
@@ -1994,6 +2006,10 @@
       "category": "multimedia",
       "requirements": {
         "webosRelease": ">=7.0"
+      },
+      "stats": {
+        "downloads": 35,
+        "stars": 0
       },
       "shortDescription": "Full-screen lyric visualizer for webOS \u2014 self-hosted Navidrome server required",
       "fullDescriptionUrl": "apps/com.cheerchen.navidromestage/full_description.html"
@@ -2684,6 +2700,10 @@
       "category": "multimedia",
       "requirements": {
         "webosRelease": ">=5.0"
+      },
+      "stats": {
+        "downloads": 14,
+        "stars": 0
       },
       "shortDescription": "TikWok TV - unofficial third-party short video viewer",
       "fullDescriptionUrl": "apps/com.tikwok.tv.ezq/full_description.html"
