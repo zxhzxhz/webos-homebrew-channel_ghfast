@@ -2358,22 +2358,22 @@
       "id": "io.unom.punktfunk.client-webos",
       "title": "Punktfunk",
       "iconUri": "https://repo.webosbrew.org/apps/icons/io.unom.punktfunk.client-webos.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos/releases/download/0.27.1/io.unom.punktfunk.client-webos.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos/releases/download/0.28.0/io.unom.punktfunk.client-webos.manifest.json",
       "manifest": {
         "id": "io.unom.punktfunk.client-webos",
-        "version": "0.27.1",
+        "version": "0.28.0",
         "type": "native",
         "title": "Punktfunk",
         "appDescription": "Punktfunk \u2014 low-latency desktop/game streaming client",
         "iconUri": "https://repo.webosbrew.org/apps/icons/io.unom.punktfunk.client-webos.png",
         "sourceUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos/releases/download/0.27.1/io.unom.punktfunk.client-webos_0.27.1_arm.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos/releases/download/0.28.0/io.unom.punktfunk.client-webos_0.28.0_arm.ipk",
         "ipkHash": {
-          "sha256": "9b9a9404a676bcd456fce520ebde20b8a0879c6a0d0f31ec1a2c2f29f8ca0179"
+          "sha256": "bae0ce9269080f29bb0bb3daa9091df15d14394719198db401c21b135d5cbff8"
         },
-        "ipkSize": 13296094,
-        "installedSize": 27821412
+        "ipkSize": 11367872,
+        "installedSize": 22083388
       },
       "pool": "main",
       "category": "game",
@@ -2407,8 +2407,8 @@
         }
       ],
       "stats": {
-        "downloads": 5898,
-        "stars": 43
+        "downloads": 5921,
+        "stars": 42
       },
       "shortDescription": "Punktfunk \u2014 low-latency desktop/game streaming client",
       "fullDescriptionUrl": "apps/io.unom.punktfunk.client-webos/full_description.html"
