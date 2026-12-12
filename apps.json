@@ -345,21 +345,21 @@
       "id": "com.biliwebos.app",
       "title": "BiliTV",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.biliwebos.app.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/asdf17128/bili-webos/releases/download/v2.7.0/com.biliwebos.app.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/asdf17128/bili-webos/releases/download/v2.8.0/com.biliwebos.app.manifest.json",
       "manifest": {
         "id": "com.biliwebos.app",
-        "version": "2.7.0",
+        "version": "2.8.0",
         "type": "web",
         "title": "BiliTV",
         "appDescription": "Bilibili client for webOS TV",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.biliwebos.app.png",
         "sourceUrl": "https://ghfast.top/https://github.com/asdf17128/bili-webos",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/asdf17128/bili-webos/releases/download/v2.7.0/com.biliwebos.app_2.7.0_all.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/asdf17128/bili-webos/releases/download/v2.8.0/com.biliwebos.app_2.8.0_all.ipk",
         "ipkHash": {
-          "sha256": "5ff2539fc657d3aa9ac08ff35003b7c221cf2f292c7023e3c9cae5918236d129"
+          "sha256": "5a0732e84e334b5c542cd442a189578a5b035f17f62bcfabe06f0def1e1abdd7"
         },
-        "ipkSize": 753288
+        "ipkSize": 762040
       },
       "pool": "main",
       "category": "streaming",
@@ -393,7 +393,7 @@
         }
       ],
       "stats": {
-        "downloads": 17268,
+        "downloads": 17331,
         "stars": 174
       },
       "shortDescription": "Bilibili client for webOS TV",
@@ -2858,20 +2858,20 @@
       "id": "com.ice.tunedeck",
       "title": "TuneDeck",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.ice.tunedeck.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck/releases/download/v0.6.0/com.ice.tunedeck.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck/releases/download/v0.6.3/com.ice.tunedeck.manifest.json",
       "manifest": {
         "id": "com.ice.tunedeck",
-        "version": "0.6.0",
+        "version": "0.6.3",
         "type": "web",
         "title": "TuneDeck",
         "appDescription": "Fast Spotify player for webOS TVs",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.ice.tunedeck.png",
         "sourceUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck/releases/download/v0.6.0/com.ice.tunedeck_0.6.0_all.ipk",
-        "ipkSize": 166568,
+        "ipkUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck/releases/download/v0.6.3/com.ice.tunedeck_0.6.3_all.ipk",
+        "ipkSize": 233756,
         "ipkHash": {
-          "sha256": "7f0abd4f4f6179cc5f3e600edb472f638d5bc332790a72146c2a89787c56191b"
+          "sha256": "43477a2c93b0b99079ef3b69c04c3723b51256606430ec96795a1c254e95e38a"
         }
       },
       "pool": "main",
@@ -2901,8 +2901,8 @@
         }
       ],
       "stats": {
-        "downloads": 107,
-        "stars": 0
+        "downloads": 198,
+        "stars": 1
       },
       "shortDescription": "Spotify-style music player for the TV remote, with lyrics and free music",
       "fullDescriptionUrl": "apps/com.ice.tunedeck/full_description.html"
@@ -3099,21 +3099,21 @@
       "id": "com.lennylxx.iptv",
       "title": "webOS IPTV Player",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.lennylxx.iptv.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/lennylxx/webos-iptv-player/releases/download/v1.19.0/com.lennylxx.iptv.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/lennylxx/webos-iptv-player/releases/download/v1.20.0/com.lennylxx.iptv.manifest.json",
       "manifest": {
         "id": "com.lennylxx.iptv",
-        "version": "1.19.0",
+        "version": "1.20.0",
         "type": "web",
         "title": "webOS IPTV Player",
         "appDescription": "IPTV player with M3U, Xtream, XMLTV, and catch-up.",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.lennylxx.iptv.png",
         "sourceUrl": "https://ghfast.top/https://github.com/lennylxx/webos-iptv-player",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/lennylxx/webos-iptv-player/releases/download/v1.19.0/com.lennylxx.iptv_1.19.0_all.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/lennylxx/webos-iptv-player/releases/download/v1.20.0/com.lennylxx.iptv_1.20.0_all.ipk",
         "ipkHash": {
-          "sha256": "1233b7a53d29757fce3323138eee5cea9048f2d7ec1178ea099e796fe4238a5b"
+          "sha256": "94df033679a31e127dc3a0911f23532a4c4e3a6015ac1b09ee1870df32393694"
         },
-        "ipkSize": 1036554
+        "ipkSize": 1165846
       },
       "pool": "main",
       "category": "multimedia",
@@ -3171,8 +3171,8 @@
         }
       ],
       "stats": {
-        "downloads": 13619,
-        "stars": 185
+        "downloads": 13851,
+        "stars": 188
       },
       "shortDescription": "IPTV player with M3U, Xtream, XMLTV EPG and catch-up.",
       "fullDescriptionUrl": "apps/com.lennylxx.iptv/full_description.html"
