@@ -1901,21 +1901,21 @@
       "id": "com.ecklf.luma",
       "title": "Luma",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.ecklf.luma.svg",
-      "manifestUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma/releases/download/v3.17.0/com.ecklf.luma.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma/releases/download/v3.18.0/com.ecklf.luma.manifest.json",
       "manifest": {
         "id": "com.ecklf.luma",
-        "version": "3.17.0",
+        "version": "3.18.0",
         "type": "native",
         "title": "Luma",
         "appDescription": "A remote-first native webOS launcher.",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.ecklf.luma.svg",
         "sourceUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma/releases/download/v3.17.0/com.ecklf.luma_3.17.0_arm.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma/releases/download/v3.18.0/com.ecklf.luma_3.18.0_arm.ipk",
         "ipkHash": {
-          "sha256": "2892bcbb9148680bf9e842034200b33e099c6ea46d2baf3e6c11a5b013b4517d"
+          "sha256": "d0999e15e26434a9d06e782f1ec89fadc3a3fe9d2d9ffee4160d6e04f97814de"
         },
-        "ipkSize": 25507556
+        "ipkSize": 26417128
       },
       "pool": "main",
       "category": "launcher",
@@ -1949,8 +1949,8 @@
         }
       ],
       "stats": {
-        "downloads": 18697,
-        "stars": 518
+        "downloads": 18816,
+        "stars": 519
       },
       "shortDescription": "A remote-first native launcher for rooted LG webOS TVs.",
       "fullDescriptionUrl": "apps/com.ecklf.luma/full_description.html"
