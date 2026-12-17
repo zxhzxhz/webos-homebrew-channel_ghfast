@@ -1000,20 +1000,20 @@
       "id": "com.github.pbalazaar.homeplus",
       "title": "Home+",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.29.0/com.github.pbalazaar.homeplus.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.30.0/com.github.pbalazaar.homeplus.manifest.json",
       "manifest": {
         "id": "com.github.pbalazaar.homeplus",
-        "version": "0.29.0",
+        "version": "0.30.0",
         "type": "native",
         "title": "Home+",
         "appDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
         "sourceUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.29.0/com.github.pbalazaar.homeplus_0.29.0_all.ipk",
-        "ipkSize": 1261836,
+        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.30.0/com.github.pbalazaar.homeplus_0.30.0_all.ipk",
+        "ipkSize": 2110122,
         "ipkHash": {
-          "sha256": "850b317d9765839a2380a3db8216e064dfc91bfb75028f5241e624a1bca3ba14"
+          "sha256": "6238b78a30ad26887834ba1c294b1f056bdf35845ee71555de01c7b7f794bbc5"
         }
       },
       "pool": "main",
@@ -1048,8 +1048,8 @@
         }
       ],
       "stats": {
-        "downloads": 4332,
-        "stars": 26
+        "downloads": 4452,
+        "stars": 27
       },
       "shortDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
       "fullDescriptionUrl": "apps/com.github.pbalazaar.homeplus/full_description.html"
@@ -2164,22 +2164,22 @@
       "id": "com.ocenfin.app",
       "title": "OcenFin",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.ocenfin.app.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.11/com.ocenfin.app.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.16/com.ocenfin.app.manifest.json",
       "manifest": {
         "id": "com.ocenfin.app",
-        "version": "2026.12.11",
+        "version": "2026.12.16",
         "type": "web",
         "title": "OcenFin",
         "appDescription": "Jellyfin client for webOS",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.ocenfin.app.png",
         "sourceUrl": "https://ghfast.top/https://github.com/seluce/OcenFin",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.11/com.ocenfin.app_2026.12.11_all.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.16/com.ocenfin.app_2026.12.16_all.ipk",
         "ipkHash": {
-          "sha256": "867e8bb72d5479418573b64aff2d3fcb03dc070a58beb03c09c6b65f3306f95b"
+          "sha256": "d9e02f2a81ee635ba4737810779ac1b19817d52fc8324c6c58202e3ffef0db43"
         },
-        "ipkSize": 2909212,
-        "installedSize": 5971615
+        "ipkSize": 2909838,
+        "installedSize": 5969470
       },
       "pool": "main",
       "category": "homemedia",
@@ -2243,7 +2243,7 @@
         }
       ],
       "stats": {
-        "downloads": 3938,
+        "downloads": 3950,
         "stars": 32
       },
       "shortDescription": "Jellyfin client for webOS",
