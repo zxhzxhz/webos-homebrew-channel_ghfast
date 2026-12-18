@@ -1850,21 +1850,21 @@
       "id": "com.ecklf.luma",
       "title": "Luma",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.ecklf.luma.svg",
-      "manifestUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma/releases/download/v3.20.0/com.ecklf.luma.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma/releases/download/v3.21.1/com.ecklf.luma.manifest.json",
       "manifest": {
         "id": "com.ecklf.luma",
-        "version": "3.20.0",
+        "version": "3.21.1",
         "type": "native",
         "title": "Luma",
         "appDescription": "A remote-first native webOS launcher.",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.ecklf.luma.svg",
         "sourceUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma/releases/download/v3.20.0/com.ecklf.luma_3.20.0_arm.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma/releases/download/v3.21.1/com.ecklf.luma_3.21.1_arm.ipk",
         "ipkHash": {
-          "sha256": "8ecd1f6994a48a3d7ef9a2cab07753b185d5f80e8ae21469a2c34fada8ace1ba"
+          "sha256": "129a78ae885c6bac6e895a5de04bfc854923a05cdf17b2a257687aa0fc575643"
         },
-        "ipkSize": 26520762
+        "ipkSize": 25283028
       },
       "pool": "main",
       "category": "launcher",
@@ -1898,8 +1898,8 @@
         }
       ],
       "stats": {
-        "downloads": 19347,
-        "stars": 522
+        "downloads": 19592,
+        "stars": 523
       },
       "shortDescription": "A remote-first native launcher for rooted LG webOS TVs.",
       "fullDescriptionUrl": "apps/com.ecklf.luma/full_description.html"
@@ -2807,20 +2807,20 @@
       "id": "com.ice.tunedeck",
       "title": "TuneDeck",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.ice.tunedeck.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck/releases/download/v0.7.0/com.ice.tunedeck.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck/releases/download/v0.7.1/com.ice.tunedeck.manifest.json",
       "manifest": {
         "id": "com.ice.tunedeck",
-        "version": "0.7.0",
+        "version": "0.7.1",
         "type": "web",
         "title": "TuneDeck",
         "appDescription": "Fast Spotify player for webOS TVs",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.ice.tunedeck.png",
         "sourceUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck/releases/download/v0.7.0/com.ice.tunedeck_0.7.0_all.ipk",
-        "ipkSize": 261928,
+        "ipkUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck/releases/download/v0.7.1/com.ice.tunedeck_0.7.1_all.ipk",
+        "ipkSize": 262602,
         "ipkHash": {
-          "sha256": "b3583f2d277dc9b667638ce10dd20624b759248ba046f5b2bb1c76a0dff63371"
+          "sha256": "0a8905c955529beb8f2716d58518d98f95bb83abf0441fb942ff35363832932b"
         }
       },
       "pool": "main",
@@ -2850,7 +2850,7 @@
         }
       ],
       "stats": {
-        "downloads": 801,
+        "downloads": 822,
         "stars": 3
       },
       "shortDescription": "Spotify-style music player for the TV remote, with lyrics and free music",
