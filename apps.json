@@ -949,20 +949,20 @@
       "id": "com.github.pbalazaar.homeplus",
       "title": "Home+",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.31.0/com.github.pbalazaar.homeplus.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.31.1/com.github.pbalazaar.homeplus.manifest.json",
       "manifest": {
         "id": "com.github.pbalazaar.homeplus",
-        "version": "0.31.0",
+        "version": "0.31.1",
         "type": "native",
         "title": "Home+",
         "appDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
         "sourceUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.31.0/com.github.pbalazaar.homeplus_0.31.0_all.ipk",
-        "ipkSize": 2130344,
+        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.31.1/com.github.pbalazaar.homeplus_0.31.1_all.ipk",
+        "ipkSize": 2130510,
         "ipkHash": {
-          "sha256": "4abb7e04800161b75d1647180558c1c2ac8a19a322460089127bd9ce38435090"
+          "sha256": "ad1591fa7fafcbedc00fbdbeaf5a7b8852bf28dd3e8bcbb8e0867ad79fe93eb7"
         }
       },
       "pool": "main",
@@ -997,8 +997,8 @@
         }
       ],
       "stats": {
-        "downloads": 5234,
-        "stars": 29
+        "downloads": 5400,
+        "stars": 30
       },
       "shortDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
       "fullDescriptionUrl": "apps/com.github.pbalazaar.homeplus/full_description.html"
@@ -2430,22 +2430,22 @@
       "id": "io.unom.punktfunk.client-webos",
       "title": "Punktfunk",
       "iconUri": "https://repo.webosbrew.org/apps/icons/io.unom.punktfunk.client-webos.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos/releases/download/0.28.0/io.unom.punktfunk.client-webos.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos/releases/download/0.29.0/io.unom.punktfunk.client-webos.manifest.json",
       "manifest": {
         "id": "io.unom.punktfunk.client-webos",
-        "version": "0.28.0",
+        "version": "0.29.0",
         "type": "native",
         "title": "Punktfunk",
         "appDescription": "Punktfunk \u2014 low-latency desktop/game streaming client",
         "iconUri": "https://repo.webosbrew.org/apps/icons/io.unom.punktfunk.client-webos.png",
         "sourceUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos/releases/download/0.28.0/io.unom.punktfunk.client-webos_0.28.0_arm.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos/releases/download/0.29.0/io.unom.punktfunk.client-webos_0.29.0_arm.ipk",
         "ipkHash": {
-          "sha256": "bae0ce9269080f29bb0bb3daa9091df15d14394719198db401c21b135d5cbff8"
+          "sha256": "20b4d9fcef255e51b73ae51dac63bf5151bb88dfe2524fea53f67cb2c8395bfc"
         },
-        "ipkSize": 11367872,
-        "installedSize": 22083388
+        "ipkSize": 11553018,
+        "installedSize": 22424020
       },
       "pool": "main",
       "category": "game",
@@ -2479,8 +2479,8 @@
         }
       ],
       "stats": {
-        "downloads": 6503,
-        "stars": 44
+        "downloads": 6533,
+        "stars": 45
       },
       "shortDescription": "Punktfunk \u2014 low-latency desktop/game streaming client",
       "fullDescriptionUrl": "apps/io.unom.punktfunk.client-webos/full_description.html"
