@@ -507,21 +507,21 @@
       "id": "io.github.sarahahzub.chromium",
       "title": "Chromium Browser",
       "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.sarahahzub.chromium.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/sarahahzub/WebOS-Chromium/releases/download/v1.1.26/io.github.sarahahzub.chromium.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/sarahahzub/WebOS-Chromium/releases/download/v1.1.38/io.github.sarahahzub.chromium.manifest.json",
       "manifest": {
         "id": "io.github.sarahahzub.chromium",
-        "version": "1.1.26",
+        "version": "1.1.38",
         "type": "native",
         "title": "Chromium Browser",
         "appDescription": "Native Chromium with the full Chrome UI, GPU rendering and hardware video decoding",
         "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.sarahahzub.chromium.png",
         "sourceUrl": "https://ghfast.top/https://github.com/sarahahzub/WebOS-Chromium",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/sarahahzub/WebOS-Chromium/releases/download/v1.1.26/io.github.sarahahzub.chromium_1.1.26_arm.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/sarahahzub/WebOS-Chromium/releases/download/v1.1.38/io.github.sarahahzub.chromium_1.1.38_arm.ipk",
         "ipkHash": {
-          "sha256": "613dced7405d2719acff841bb31634a1786f222d021b51f77d2fb085089b66a7"
+          "sha256": "4bb9dd9088d05ed9eee22ebe51a2ee01b7ff4df1b3b48692026b484403031b29"
         },
-        "ipkSize": 118261746
+        "ipkSize": 118272872
       },
       "pool": "main",
       "category": "internet",
@@ -561,7 +561,7 @@
         }
       ],
       "stats": {
-        "downloads": 22535,
+        "downloads": 22567,
         "stars": 63
       },
       "shortDescription": "Chromium 151 with the full Chrome interface, made for the TV",
@@ -1442,21 +1442,21 @@
       "id": "com.seeky91.immichtv",
       "title": "Immich TV",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.seeky91.immichtv.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/Seeky91/immich-tv-webos/releases/download/v1.7.1/manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/Seeky91/immich-tv-webos/releases/download/v1.7.2/manifest.json",
       "manifest": {
         "id": "com.seeky91.immichtv",
         "title": "Immich TV",
-        "version": "1.7.1",
+        "version": "1.7.2",
         "type": "web",
         "appDescription": "Read-only Immich photo & video client for LG webOS TVs",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.seeky91.immichtv.png",
         "sourceUrl": "https://ghfast.top/https://github.com/Seeky91/immich-tv-webos",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/Seeky91/immich-tv-webos/releases/download/v1.7.1/com.seeky91.immichtv_1.7.1_all.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/Seeky91/immich-tv-webos/releases/download/v1.7.2/com.seeky91.immichtv_1.7.2_all.ipk",
         "ipkHash": {
-          "sha256": "71405be072c6e085d6ef9cb5bcd1025c77aebe0e9be4e70ac326dd0ca7b2b227"
+          "sha256": "fd5f75b768b8c1d4bcd9c2498400291136785b93dedf06b0683b6d86e5e9e783"
         },
-        "ipkSize": 1283774
+        "ipkSize": 1288402
       },
       "pool": "main",
       "category": "homemedia",
@@ -1515,7 +1515,7 @@
         }
       ],
       "stats": {
-        "downloads": 8995,
+        "downloads": 9023,
         "stars": 46
       },
       "shortDescription": "Read-only Immich photo & video client for LG webOS TVs",
