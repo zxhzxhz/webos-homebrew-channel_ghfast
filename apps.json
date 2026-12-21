@@ -2159,22 +2159,22 @@
       "id": "com.ocenfin.app",
       "title": "OcenFin",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.ocenfin.app.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.16/com.ocenfin.app.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.21/com.ocenfin.app.manifest.json",
       "manifest": {
         "id": "com.ocenfin.app",
-        "version": "2026.12.16",
+        "version": "2026.12.21",
         "type": "web",
         "title": "OcenFin",
         "appDescription": "Jellyfin client for webOS",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.ocenfin.app.png",
         "sourceUrl": "https://ghfast.top/https://github.com/seluce/OcenFin",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.16/com.ocenfin.app_2026.12.16_all.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.21/com.ocenfin.app_2026.12.21_all.ipk",
         "ipkHash": {
-          "sha256": "d9e02f2a81ee635ba4737810779ac1b19817d52fc8324c6c58202e3ffef0db43"
+          "sha256": "be1e73259af4109a84f45e283b56d4d210e45fba08ac0d916ca7fecb3d526ab7"
         },
-        "ipkSize": 2909838,
-        "installedSize": 5969470
+        "ipkSize": 2921488,
+        "installedSize": 6006847
       },
       "pool": "main",
       "category": "homemedia",
@@ -2238,7 +2238,7 @@
         }
       ],
       "stats": {
-        "downloads": 4091,
+        "downloads": 4129,
         "stars": 33
       },
       "shortDescription": "Jellyfin client for webOS",
