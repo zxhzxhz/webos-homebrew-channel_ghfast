@@ -34,7 +34,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 5194,
+        "downloads": 5272,
         "stars": 0
       },
       "shortDescription": "The classic 2048 puzzle game, played with the remote",
@@ -77,7 +77,7 @@
         }
       ],
       "stats": {
-        "downloads": 87343,
+        "downloads": 87425,
         "stars": 35
       },
       "shortDescription": "Technical Demo for SpaceCadetPinball",
@@ -135,7 +135,7 @@
         }
       ],
       "stats": {
-        "downloads": 45719,
+        "downloads": 45847,
         "stars": 36
       },
       "shortDescription": "Aerial custom webOS Screensaver",
@@ -223,7 +223,7 @@
         }
       ],
       "stats": {
-        "downloads": 635,
+        "downloads": 680,
         "stars": 3
       },
       "shortDescription": "Music Assistant TV companion: MilkDrop visuals, artwork, lyrics and playback",
@@ -252,7 +252,7 @@
       "pool": "main",
       "category": "multimedia",
       "stats": {
-        "downloads": 21126,
+        "downloads": 21270,
         "stars": 52
       },
       "shortDescription": "Amazon Prime Video Patcher",
@@ -284,7 +284,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 100775,
+        "downloads": 101163,
         "stars": 42
       },
       "shortDescription": "Keeps your Developer Mode session token refreshed automatically",
@@ -342,7 +342,7 @@
         }
       ],
       "stats": {
-        "downloads": 17930,
+        "downloads": 18014,
         "stars": 177
       },
       "shortDescription": "Bilibili client for webOS TV",
@@ -371,7 +371,7 @@
       "pool": "main",
       "category": "utility",
       "stats": {
-        "downloads": 15373,
+        "downloads": 15421,
         "stars": 7
       },
       "shortDescription": "Laugh in the face of the settings and disable Bluetooth anyway!",
@@ -403,8 +403,8 @@
         "webosRelease": ">=7.0"
       },
       "stats": {
-        "downloads": 17165,
-        "stars": 74
+        "downloads": 17230,
+        "stars": 75
       },
       "shortDescription": "Jellyfin client for LG webOS TVs, built with Enact Sandstone.",
       "fullDescriptionUrl": "apps/com.breezyfin.app/full_description.html"
@@ -448,7 +448,7 @@
         }
       ],
       "stats": {
-        "downloads": 23390,
+        "downloads": 23434,
         "stars": 19
       },
       "shortDescription": "media.ccc.de library application (EXPERIMENTAL)",
@@ -497,7 +497,7 @@
         }
       ],
       "stats": {
-        "downloads": 51290,
+        "downloads": 51346,
         "stars": 15
       },
       "shortDescription": "Technical Demo for Chocolate Doom",
@@ -561,8 +561,8 @@
         }
       ],
       "stats": {
-        "downloads": 22567,
-        "stars": 63
+        "downloads": 23391,
+        "stars": 64
       },
       "shortDescription": "Chromium 151 with the full Chrome interface, made for the TV",
       "fullDescriptionUrl": "apps/io.github.sarahahzub.chromium/full_description.html"
@@ -594,7 +594,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 127408,
+        "downloads": 127516,
         "stars": 99
       },
       "shortDescription": "Unofficial Crunchyroll app for WebOS TV",
@@ -658,7 +658,7 @@
         }
       ],
       "stats": {
-        "downloads": 39328,
+        "downloads": 39385,
         "stars": 23
       },
       "shortDescription": "Unofficial Crunchyroll app for LG Smart TVs.",
@@ -701,7 +701,7 @@
         }
       ],
       "stats": {
-        "downloads": 60051,
+        "downloads": 60127,
         "stars": 23
       },
       "shortDescription": "The last custom webOS Screensaver you will ever need",
@@ -733,7 +733,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 3841,
+        "downloads": 3860,
         "stars": 6
       },
       "shortDescription": "Native decoder benchmark for rooted LG webOS TVs.",
@@ -803,7 +803,7 @@
         }
       ],
       "stats": {
-        "downloads": 4001,
+        "downloads": 4041,
         "stars": 1
       },
       "shortDescription": "DecoTV client for webOS \u2014 self-hosted server required",
@@ -833,7 +833,7 @@
       "pool": "main",
       "category": "game",
       "stats": {
-        "downloads": 14738,
+        "downloads": 14871,
         "stars": 24
       },
       "shortDescription": "The worldwide smash hit game Fruit Ninja is now available on webOS (unofficial)!",
@@ -887,7 +887,7 @@
         }
       ],
       "stats": {
-        "downloads": 2567,
+        "downloads": 2593,
         "stars": 0
       },
       "shortDescription": "The classic Android Froyo 3D photo gallery, for photos on a USB drive",
@@ -939,8 +939,8 @@
         }
       ],
       "stats": {
-        "downloads": 8445,
-        "stars": 18
+        "downloads": 8751,
+        "stars": 19
       },
       "shortDescription": "Choose which app opens when you press Home",
       "fullDescriptionUrl": "apps/org.webosbrew.homechooser/full_description.html"
@@ -997,8 +997,8 @@
         }
       ],
       "stats": {
-        "downloads": 5640,
-        "stars": 30
+        "downloads": 6024,
+        "stars": 33
       },
       "shortDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
       "fullDescriptionUrl": "apps/com.github.pbalazaar.homeplus/full_description.html"
@@ -1034,8 +1034,8 @@
         }
       ],
       "stats": {
-        "downloads": 771035,
-        "stars": 1914
+        "downloads": 772514,
+        "stars": 1918
       },
       "shortDescription": "webOS Homebrew installer",
       "featured": true,
@@ -1071,7 +1071,7 @@
         }
       ],
       "stats": {
-        "downloads": 61923,
+        "downloads": 61949,
         "stars": 10
       },
       "shortDescription": "Repairs and updates a broken Homebrew Channel installation",
@@ -1148,7 +1148,7 @@
         }
       ],
       "stats": {
-        "downloads": 1021,
+        "downloads": 1067,
         "stars": 30
       },
       "shortDescription": "PlayStation Remote Play for LG webOS TVs",
@@ -1188,7 +1188,7 @@
         }
       ],
       "stats": {
-        "downloads": 469,
+        "downloads": 496,
         "stars": 3
       },
       "shortDescription": "Hotstar ad-block patcher (SSAI, pre-roll, mid-roll, pause & display ads)",
@@ -1220,7 +1220,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 57919,
+        "downloads": 58013,
         "stars": 64
       },
       "shortDescription": "HyperHDR for WebOS",
@@ -1252,7 +1252,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 43950,
+        "downloads": 43993,
         "stars": 16
       },
       "shortDescription": "Hyperion.NG for WebOS",
@@ -1281,7 +1281,7 @@
       "pool": "main",
       "category": "screensaver",
       "stats": {
-        "downloads": 4970,
+        "downloads": 4994,
         "stars": 3
       },
       "shortDescription": "GIF screensaver for rooted LG webOS TVs",
@@ -1324,7 +1324,7 @@
         }
       ],
       "stats": {
-        "downloads": 79151,
+        "downloads": 79250,
         "stars": 386
       },
       "shortDescription": "SDL2-based Steam Link client for webOS TV",
@@ -1356,7 +1356,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 8928,
+        "downloads": 9006,
         "stars": 69
       },
       "shortDescription": "Browse your self-hosted Immich photo and video library on webOS TV.",
@@ -1432,8 +1432,8 @@
         }
       ],
       "stats": {
-        "downloads": 332,
-        "stars": 1
+        "downloads": 352,
+        "stars": 2
       },
       "shortDescription": "Your immich photos and videos on older LG TVs (webOS 3 and 4).",
       "fullDescriptionUrl": "apps/com.cgbeaulieu.immichlite/full_description.html"
@@ -1515,7 +1515,7 @@
         }
       ],
       "stats": {
-        "downloads": 9023,
+        "downloads": 9064,
         "stars": 46
       },
       "shortDescription": "Read-only Immich photo & video client for LG webOS TVs",
@@ -1547,7 +1547,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 113207,
+        "downloads": 113358,
         "stars": 891
       },
       "shortDescription": "A webOS client to connect to a Jellyfin Server instance and stream media.",
@@ -1579,7 +1579,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 335,
+        "downloads": 359,
         "stars": 2
       },
       "shortDescription": "Multi-user Jellyfin client with profile switcher and PIN protection",
@@ -1637,7 +1637,7 @@
         }
       ],
       "stats": {
-        "downloads": 3415,
+        "downloads": 3501,
         "stars": 6
       },
       "shortDescription": "Watch Kick livestreams on your LG webOS TV. Unofficial.",
@@ -1702,7 +1702,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 25725,
+        "downloads": 25845,
         "stars": 13
       },
       "shortDescription": "LG App Update Blocker - Let you run apps without being forced to update",
@@ -1731,7 +1731,7 @@
       "pool": "main",
       "category": "utility",
       "stats": {
-        "downloads": 75827,
+        "downloads": 75992,
         "stars": 115
       },
       "shortDescription": "LG Input Hook - Button remapper for TV remotes",
@@ -1771,7 +1771,7 @@
         }
       ],
       "stats": {
-        "downloads": 26406,
+        "downloads": 26799,
         "stars": 174
       },
       "shortDescription": "Switches off LG TV surveillance: ad delivery, ACR and always-on voice capture.",
@@ -1811,8 +1811,8 @@
         }
       ],
       "stats": {
-        "downloads": 33682,
-        "stars": 564
+        "downloads": 33904,
+        "stars": 566
       },
       "shortDescription": "Native Jellyfin client for WebOS",
       "fullDescriptionUrl": "apps/org.litefin.app/full_description.html"
@@ -1898,8 +1898,8 @@
         }
       ],
       "stats": {
-        "downloads": 21401,
-        "stars": 530
+        "downloads": 21696,
+        "stars": 535
       },
       "shortDescription": "A remote-first native launcher for rooted LG webOS TVs.",
       "fullDescriptionUrl": "apps/com.ecklf.luma/full_description.html"
@@ -1908,21 +1908,21 @@
       "id": "com.github.afonsojramos.magicmapper",
       "title": "Magic Mapper",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.afonsojramos.magicmapper.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos/releases/download/v2.7.0/com.github.afonsojramos.magicmapper.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos/releases/download/v2.8.0/com.github.afonsojramos.magicmapper.manifest.json",
       "manifest": {
         "appDescription": "Discover, disable, and remap LG Magic Remote buttons from the TV",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.afonsojramos.magicmapper.png",
         "id": "com.github.afonsojramos.magicmapper",
         "ipkHash": {
-          "sha256": "c8709fe6ad1f7afaf396049547a1d5e2ef41712336b75750b68d431684a6bc22"
+          "sha256": "fe3ad6afb7b2e65c150e6ba4a84602b371d290d6c4c419129de61e90fca078ab"
         },
-        "ipkUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos/releases/download/v2.7.0/com.github.afonsojramos.magicmapper_2.7.0_arm.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos/releases/download/v2.8.0/com.github.afonsojramos.magicmapper_2.8.0_arm.ipk",
         "rootRequired": true,
         "sourceUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos",
         "title": "Magic Mapper",
         "type": "native",
-        "version": "2.7.0",
-        "ipkSize": 1773444
+        "version": "2.8.0",
+        "ipkSize": 1780060
       },
       "pool": "main",
       "category": "utility",
@@ -1944,7 +1944,7 @@
         }
       ],
       "stats": {
-        "downloads": 797,
+        "downloads": 899,
         "stars": 19
       },
       "shortDescription": "Remap LG Magic Remote buttons directly on your TV",
@@ -2032,8 +2032,8 @@
         }
       ],
       "stats": {
-        "downloads": 38023,
-        "stars": 524
+        "downloads": 38399,
+        "stars": 526
       },
       "shortDescription": "Moonfin is an enhanced Jellyfin client for LG Smart TVs supporting webOS 3+",
       "fullDescriptionUrl": "apps/org.moonfin.webos/full_description.html"
@@ -2062,8 +2062,8 @@
       "category": "game",
       "detailIconUri": "https://ghfast.top/https://raw.githubusercontent.com/mariotaku/moonlight-tv/main/res/moonlight_320.png",
       "stats": {
-        "downloads": 331588,
-        "stars": 1580
+        "downloads": 332377,
+        "stars": 1581
       },
       "shortDescription": "Open Source NVIDIA GameStream Client",
       "featured": true,
@@ -2117,7 +2117,7 @@
         }
       ],
       "stats": {
-        "downloads": 1759,
+        "downloads": 1853,
         "stars": 52
       },
       "shortDescription": "A native Jellyfin client for LG webOS TVs, played by the TV's own decoder",
@@ -2149,7 +2149,7 @@
         "webosRelease": ">=7.0"
       },
       "stats": {
-        "downloads": 377,
+        "downloads": 398,
         "stars": 0
       },
       "shortDescription": "Full-screen lyric visualizer for webOS \u2014 self-hosted Navidrome server required",
@@ -2238,7 +2238,7 @@
         }
       ],
       "stats": {
-        "downloads": 4129,
+        "downloads": 4135,
         "stars": 33
       },
       "shortDescription": "Jellyfin client for webOS",
@@ -2270,7 +2270,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 10528,
+        "downloads": 10588,
         "stars": 9
       },
       "shortDescription": "Opens webOS hidden service menus (inStart, ezAdjust) over the current app",
@@ -2299,7 +2299,7 @@
       "pool": "main",
       "category": "game",
       "stats": {
-        "downloads": 12559,
+        "downloads": 12579,
         "stars": 4
       },
       "shortDescription": "Technical Demo for OpenTTD",
@@ -2331,8 +2331,8 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 65307,
-        "stars": 439
+        "downloads": 65442,
+        "stars": 440
       },
       "shortDescription": "Hyperion Sender App - Ambilight for WebOS",
       "fullDescriptionUrl": "apps/org.webosbrew.piccap/full_description.html"
@@ -2360,7 +2360,7 @@
       "pool": "main",
       "category": "amblight",
       "stats": {
-        "downloads": 22847,
+        "downloads": 22872,
         "stars": 1
       },
       "shortDescription": "Movies - RakutenTV button",
@@ -2419,7 +2419,7 @@
         }
       ],
       "stats": {
-        "downloads": 6588,
+        "downloads": 6659,
         "stars": 45
       },
       "shortDescription": "Punktfunk \u2014 low-latency desktop/game streaming client",
@@ -2479,8 +2479,8 @@
         }
       ],
       "stats": {
-        "downloads": 17711,
-        "stars": 1360
+        "downloads": 17872,
+        "stars": 1361
       },
       "shortDescription": "A fast, native Plex client for LG webOS TVs \u2014 no browser",
       "fullDescriptionUrl": "apps/com.beb.plxnative/full_description.html"
@@ -2543,7 +2543,7 @@
         }
       ],
       "stats": {
-        "downloads": 7644,
+        "downloads": 7732,
         "stars": 9
       },
       "shortDescription": "Open-source M3U player with EPG, catch-up playback and remote-friendly controls.",
@@ -2572,7 +2572,7 @@
       "pool": "main",
       "category": "game",
       "stats": {
-        "downloads": 122048,
+        "downloads": 122211,
         "stars": 49
       },
       "shortDescription": "Emulation frontend",
@@ -2626,7 +2626,7 @@
         }
       ],
       "stats": {
-        "downloads": 1308,
+        "downloads": 1341,
         "stars": 7
       },
       "shortDescription": "Classic adventure game engine",
@@ -2658,7 +2658,7 @@
         "webosRelease": ">=7.0"
       },
       "stats": {
-        "downloads": 6109,
+        "downloads": 6136,
         "stars": 18
       },
       "shortDescription": "Cinema-style Music Assistant player with album-art theming",
@@ -2687,7 +2687,7 @@
       "pool": "main",
       "category": "streaming",
       "stats": {
-        "downloads": 9591,
+        "downloads": 9635,
         "stars": 5
       },
       "shortDescription": "SmartTwitchTV wrapper app for webOS with hosted compatibility bridge",
@@ -2719,7 +2719,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 19042,
+        "downloads": 19075,
         "stars": 11
       },
       "shortDescription": "Force the TV sound mode to stay on the one you want",
@@ -2751,7 +2751,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 41380,
+        "downloads": 41401,
         "stars": 5
       },
       "shortDescription": "Minimal streaming.media.ccc.de player application (EXPERIMENTAL)",
@@ -2811,7 +2811,7 @@
         "webosRelease": ">=7.0"
       },
       "stats": {
-        "downloads": 11351,
+        "downloads": 11387,
         "stars": 7
       },
       "shortDescription": "A web-based Subsonic music player.",
@@ -2843,7 +2843,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 2104,
+        "downloads": 2232,
         "stars": 1
       },
       "shortDescription": "TikWok TV - unofficial third-party short video viewer",
@@ -2896,7 +2896,7 @@
         }
       ],
       "stats": {
-        "downloads": 990,
+        "downloads": 1070,
         "stars": 3
       },
       "shortDescription": "Spotify-style music player for the TV remote, with lyrics and free music",
@@ -2949,7 +2949,7 @@
         }
       ],
       "stats": {
-        "downloads": 803,
+        "downloads": 827,
         "stars": 0
       },
       "shortDescription": "Ad-free playback for the stock TVer app. One small file, no proxy, reversible.",
@@ -2988,7 +2988,7 @@
         }
       ],
       "stats": {
-        "downloads": 59446,
+        "downloads": 59573,
         "stars": 78
       },
       "shortDescription": "Modded Twitch app that hides ads and claims channel points",
@@ -3020,7 +3020,7 @@
         "webosRelease": ">=4.0"
       },
       "stats": {
-        "downloads": 35637,
+        "downloads": 35679,
         "stars": 39
       },
       "shortDescription": "webOS VNC Server",
@@ -3052,7 +3052,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 25905,
+        "downloads": 26001,
         "stars": 19
       },
       "shortDescription": "OpenVPN Client with control UI.",
@@ -3084,7 +3084,7 @@
         "webosRelease": ">=4.5"
       },
       "stats": {
-        "downloads": 6240,
+        "downloads": 6269,
         "stars": 13
       },
       "shortDescription": "EGL/GLES/Wayland 64-bit bridge and userspace for webOS.",
@@ -3166,8 +3166,8 @@
         }
       ],
       "stats": {
-        "downloads": 16163,
-        "stars": 200
+        "downloads": 16442,
+        "stars": 203
       },
       "shortDescription": "IPTV player with M3U, Xtream, XMLTV EPG and catch-up.",
       "fullDescriptionUrl": "apps/com.lennylxx.iptv/full_description.html"
@@ -3198,7 +3198,7 @@
         "webosRelease": ">=1.0"
       },
       "stats": {
-        "downloads": 9256,
+        "downloads": 9316,
         "stars": 7
       },
       "shortDescription": "Native terminal for rooted TVs: run shell commands without a laptop",
@@ -3229,7 +3229,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 87596,
+        "downloads": 87656,
         "stars": 45
       },
       "shortDescription": "Watch and record live TV from a TVHeadend server",
@@ -3269,7 +3269,7 @@
         }
       ],
       "stats": {
-        "downloads": 1070,
+        "downloads": 1211,
         "stars": 15
       },
       "shortDescription": "A customizable channel launcher for LG webOS TVs.",
@@ -3300,7 +3300,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 7798,
+        "downloads": 7871,
         "stars": 12
       },
       "shortDescription": "WireGuard VPN client for rooted TVs",
@@ -3332,7 +3332,7 @@
         "webosRelease": ">=7.0"
       },
       "stats": {
-        "downloads": 807,
+        "downloads": 831,
         "stars": 2
       },
       "shortDescription": "Keeps ethernet Wake-on-LAN working in standby indefinitely",
@@ -3374,7 +3374,7 @@
         }
       ],
       "stats": {
-        "downloads": 1084558,
+        "downloads": 1086390,
         "stars": 1651
       },
       "shortDescription": "YouTube TV app with ad blocking and SponsorBlock",
