@@ -381,21 +381,21 @@
       "id": "com.breezyfin.app",
       "title": "Breezyfin",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.breezyfin.app.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/botagas/Breezyfin/releases/download/v0.2.2/com.breezyfin.app.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/botagas/Breezyfin/releases/download/v0.2.3/com.breezyfin.app.manifest.json",
       "manifest": {
         "id": "com.breezyfin.app",
-        "version": "0.2.2",
+        "version": "0.2.3",
         "type": "web",
         "title": "Breezyfin",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.breezyfin.app.png",
         "sourceUrl": "https://ghfast.top/https://github.com/botagas/Breezyfin",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/botagas/Breezyfin/releases/download/v0.2.2/com.breezyfin.app_0.2.2_all.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/botagas/Breezyfin/releases/download/v0.2.3/com.breezyfin.app_0.2.3_all.ipk",
         "ipkHash": {
-          "sha256": "e62e61e234b98576489ff45b951dc6a0f91c6957f94229a2c8f4be71902d5753"
+          "sha256": "8870e479278c56186b47d465166dc179b4990863fd73277e20eab54645006031"
         },
-        "appDescription": "Jellyfin client for LG webOS TVs, built with Enact Sandstone.",
-        "ipkSize": 19700258
+        "appDescription": "Jellyfin client for LG TVs running webOS 22 (webOS 7) or newer. Support for webOS 6 is experimental.",
+        "ipkSize": 19721348
       },
       "pool": "main",
       "category": "homemedia",
@@ -403,10 +403,10 @@
         "webosRelease": ">=7.0"
       },
       "stats": {
-        "downloads": 17403,
-        "stars": 75
+        "downloads": 17449,
+        "stars": 76
       },
-      "shortDescription": "Jellyfin client for LG webOS TVs, built with Enact Sandstone.",
+      "shortDescription": "Jellyfin client for LG TVs running webOS 22 (webOS 7) or newer. Support for webOS 6 is experimental.",
       "fullDescriptionUrl": "apps/com.breezyfin.app/full_description.html"
     },
     {
