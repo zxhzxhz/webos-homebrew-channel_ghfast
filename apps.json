@@ -949,20 +949,20 @@
       "id": "com.github.pbalazaar.homeplus",
       "title": "Home+",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.32.0/com.github.pbalazaar.homeplus.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.33.0/com.github.pbalazaar.homeplus.manifest.json",
       "manifest": {
         "id": "com.github.pbalazaar.homeplus",
-        "version": "0.32.0",
+        "version": "0.33.0",
         "type": "native",
         "title": "Home+",
         "appDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
         "sourceUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.32.0/com.github.pbalazaar.homeplus_0.32.0_all.ipk",
-        "ipkSize": 4126314,
+        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.33.0/com.github.pbalazaar.homeplus_0.33.0_all.ipk",
+        "ipkSize": 4151802,
         "ipkHash": {
-          "sha256": "467fa5ac9e57cd2bc80acc311fba85248be57f2beb2b7ab582c4a8dc8967e613"
+          "sha256": "3495ca2c7fa53a95db01bc7d834bba8c497f7608eeae21608ca0a4f8fe205b4b"
         }
       },
       "pool": "main",
@@ -997,8 +997,8 @@
         }
       ],
       "stats": {
-        "downloads": 7326,
-        "stars": 37
+        "downloads": 7567,
+        "stars": 38
       },
       "shortDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
       "fullDescriptionUrl": "apps/com.github.pbalazaar.homeplus/full_description.html"
