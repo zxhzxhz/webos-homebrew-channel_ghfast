@@ -1334,21 +1334,21 @@
       "id": "com.immich.webos",
       "title": "Immich",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.immich.webos.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/aneeshtigga/immich-webos/releases/download/v0.15.3/com.immich.webos.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/aneeshtigga/immich-webos/releases/download/v0.16.0/com.immich.webos.manifest.json",
       "manifest": {
         "id": "com.immich.webos",
-        "version": "0.15.3",
+        "version": "0.16.0",
         "type": "web",
         "title": "Immich",
         "appDescription": "Browse your self-hosted Immich photo and video library on webOS TV.",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.immich.webos.png",
         "sourceUrl": "https://ghfast.top/https://github.com/aneeshtigga/immich-webos",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/aneeshtigga/immich-webos/releases/download/v0.15.3/com.immich.webos.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/aneeshtigga/immich-webos/releases/download/v0.16.0/com.immich.webos.ipk",
         "ipkHash": {
-          "sha256": "fb86f54601d631944d2794e5f3fe7f7a42dbf84c2844ac30a0dfab3fb76993fc"
+          "sha256": "91cd7a8facb02eb95768e1ea77de6aaa316e076588a71422ce1576fd5ba3d327"
         },
-        "ipkSize": 912494
+        "ipkSize": 914658
       },
       "pool": "main",
       "category": "homemedia",
@@ -1356,7 +1356,7 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 9305,
+        "downloads": 9368,
         "stars": 70
       },
       "shortDescription": "Browse your self-hosted Immich photo and video library on webOS TV.",
@@ -1908,21 +1908,21 @@
       "id": "com.github.afonsojramos.magicmapper",
       "title": "Magic Mapper",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.afonsojramos.magicmapper.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos/releases/download/v2.9.0/com.github.afonsojramos.magicmapper.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos/releases/download/v2.9.2/com.github.afonsojramos.magicmapper.manifest.json",
       "manifest": {
         "appDescription": "Discover, disable, and remap LG Magic Remote buttons from the TV",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.afonsojramos.magicmapper.png",
         "id": "com.github.afonsojramos.magicmapper",
         "ipkHash": {
-          "sha256": "48bad99d53caea42e09e2c249b7732fc44ffdb6fcd140faeb5fc7e64772826d3"
+          "sha256": "778dc3732c44ae3383d8c3492cccebe6dfc53aea0cd270a1e8273ae830cdc060"
         },
-        "ipkUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos/releases/download/v2.9.0/com.github.afonsojramos.magicmapper_2.9.0_arm.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos/releases/download/v2.9.2/com.github.afonsojramos.magicmapper_2.9.2_arm.ipk",
         "rootRequired": true,
         "sourceUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos",
         "title": "Magic Mapper",
         "type": "native",
-        "version": "2.9.0",
-        "ipkSize": 1784302
+        "version": "2.9.2",
+        "ipkSize": 1784526
       },
       "pool": "main",
       "category": "utility",
@@ -1944,7 +1944,7 @@
         }
       ],
       "stats": {
-        "downloads": 1333,
+        "downloads": 1442,
         "stars": 20
       },
       "shortDescription": "Remap LG Magic Remote buttons directly on your TV",
@@ -2853,20 +2853,20 @@
       "id": "com.ice.tunedeck",
       "title": "TuneDeck",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.ice.tunedeck.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck/releases/download/v0.7.1/com.ice.tunedeck.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck/releases/download/v0.7.2/com.ice.tunedeck.manifest.json",
       "manifest": {
         "id": "com.ice.tunedeck",
-        "version": "0.7.1",
+        "version": "0.7.2",
         "type": "web",
         "title": "TuneDeck",
         "appDescription": "Fast Spotify player for webOS TVs",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.ice.tunedeck.png",
         "sourceUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck/releases/download/v0.7.1/com.ice.tunedeck_0.7.1_all.ipk",
-        "ipkSize": 262602,
+        "ipkUrl": "https://ghfast.top/https://github.com/Eraxty/Tunedeck/releases/download/v0.7.2/com.ice.tunedeck_0.7.2_all.ipk",
+        "ipkSize": 277162,
         "ipkHash": {
-          "sha256": "0a8905c955529beb8f2716d58518d98f95bb83abf0441fb942ff35363832932b"
+          "sha256": "792a587ad1bbf766a1d56b9f54ffe83c9c6c537f4c9988d0d4d7fd9b52906b7b"
         }
       },
       "pool": "main",
@@ -2896,7 +2896,7 @@
         }
       ],
       "stats": {
-        "downloads": 1510,
+        "downloads": 1603,
         "stars": 3
       },
       "shortDescription": "Spotify-style music player for the TV remote, with lyrics and free music",
