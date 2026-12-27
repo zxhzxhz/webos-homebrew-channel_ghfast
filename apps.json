@@ -1,9 +1,9 @@
 {
   "paging": {
     "page": 1,
-    "count": 77,
+    "count": 78,
     "maxPage": 1,
-    "itemsTotal": 77,
+    "itemsTotal": 78,
     "prevUrl": null,
     "nextUrl": null
   },
@@ -813,20 +813,20 @@
       "id": "io.github.josippapez.dtsenabler",
       "title": "DTS Enabler",
       "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.josippapez.dtsenabler.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.120.3/io.github.josippapez.dtsenabler.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.121.6/io.github.josippapez.dtsenabler.manifest.json",
       "manifest": {
         "id": "io.github.josippapez.dtsenabler",
-        "version": "2.120.3",
+        "version": "2.121.6",
         "type": "web",
         "title": "DTS Enabler",
         "appDescription": "Restores DTS and Dolby TrueHD sound on rooted LG TVs with webOS 25 or 26 firmware, in MKV, MP4, TS and M2TS. Also restores DTS on OLED A1, C1 and G1 (webOS 6) and OLED CX (webOS 5), with TrueHD as an experimental switch. On OLED C2, G2 and CS with webOS 22 to 24 firmware it offers experimental DTS, on exact firmware only, with TrueHD and 5.1 to an eARC receiver as experimental switches not tested on a TV yet. Needs root and the Homebrew Channel.",
         "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.josippapez.dtsenabler.png",
         "sourceUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.120.3/io.github.josippapez.dtsenabler_2.120.3_all.ipk",
-        "ipkSize": 40359704,
+        "ipkUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.121.6/io.github.josippapez.dtsenabler_2.121.6_all.ipk",
+        "ipkSize": 40369460,
         "ipkHash": {
-          "sha256": "ba1dc988732d27eb98dd30243bff86b58239584352c794a72d96bc1bcdb7357c"
+          "sha256": "b9a9d54b9dede4aaa1734182f1b20311345a2f726553380a6e9e084d62295be1"
         }
       },
       "pool": "main",
@@ -835,8 +835,8 @@
         "webosRelease": ">=5.0"
       },
       "stats": {
-        "downloads": 4515,
-        "stars": 117
+        "downloads": 4792,
+        "stars": 124
       },
       "shortDescription": "Restores DTS and Dolby TrueHD sound on rooted LG TVs with webOS 25 or 26 firmware, in MKV, MP4, TS and M2TS. Also restores DTS on OLED A1, C1 and G1 (webOS 6) and OLED CX (webOS 5), with TrueHD as an experimental switch. On OLED C2, G2 and CS with webOS 22 to 24 firmware it offers experimental DTS, on exact firmware only, with TrueHD and 5.1 to an eARC receiver as experimental switches not tested on a TV yet. Needs root and the Homebrew Channel.",
       "fullDescriptionUrl": "apps/io.github.josippapez.dtsenabler/full_description.html"
@@ -1474,21 +1474,21 @@
       "id": "com.seeky91.immichtv",
       "title": "Immich TV",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.seeky91.immichtv.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/Seeky91/immich-tv-webos/releases/download/v1.8.0/manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/Seeky91/immich-tv-webos/releases/download/v1.8.1/manifest.json",
       "manifest": {
         "id": "com.seeky91.immichtv",
         "title": "Immich TV",
-        "version": "1.8.0",
+        "version": "1.8.1",
         "type": "web",
         "appDescription": "Read-only Immich photo & video client for LG webOS TVs",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.seeky91.immichtv.png",
         "sourceUrl": "https://ghfast.top/https://github.com/Seeky91/immich-tv-webos",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/Seeky91/immich-tv-webos/releases/download/v1.8.0/com.seeky91.immichtv_1.8.0_all.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/Seeky91/immich-tv-webos/releases/download/v1.8.1/com.seeky91.immichtv_1.8.1_all.ipk",
         "ipkHash": {
-          "sha256": "edf602523e83c6dfc908d4552a38f52f71231b6ef68bb2cd927de0f68bcacb67"
+          "sha256": "7400e1b17d7f10f5bd23d320b6d64dc14d74e5762adc8767a2375e1066cca678"
         },
-        "ipkSize": 1344684
+        "ipkSize": 1351404
       },
       "pool": "main",
       "category": "homemedia",
@@ -1545,7 +1545,7 @@
         }
       ],
       "stats": {
-        "downloads": 9509,
+        "downloads": 9573,
         "stars": 47
       },
       "shortDescription": "Read-only Immich photo & video client for LG webOS TVs",
@@ -1846,6 +1846,35 @@
       },
       "shortDescription": "Native Jellyfin client for WebOS",
       "fullDescriptionUrl": "apps/org.litefin.app/full_description.html"
+    },
+    {
+      "id": "com.nobunagasepuku.lolcast",
+      "title": "Lolcast",
+      "iconUri": "https://repo.webosbrew.org/apps/icons/com.nobunagasepuku.lolcast.png",
+      "manifestUrl": "https://codeberg.org/nobunaga/LoLCast/releases/download/latest/com.nobunagasepuku.lolcast.manifest.json",
+      "manifest": {
+        "id": "com.nobunagasepuku.lolcast",
+        "version": "0.1.1",
+        "type": "native",
+        "title": "Lolcast",
+        "appDescription": "Receives video and audio cast from VLC",
+        "iconUri": "https://repo.webosbrew.org/apps/icons/com.nobunagasepuku.lolcast.png",
+        "sourceUrl": "https://codeberg.org/nobunaga/LoLCast",
+        "rootRequired": false,
+        "ipkUrl": "https://codeberg.org/nobunaga/LoLCast/releases/download/v0.1.1/com.nobunagasepuku.lolcast_0.1.1_arm.ipk",
+        "ipkHash": {
+          "sha256": "8eb57edf44d154e81d74d17cfd8603e04bf53cee1b075ab34eb532a84fb01ea6"
+        },
+        "ipkSize": 7412214,
+        "installedSize": 16299688
+      },
+      "pool": "main",
+      "category": "multimedia",
+      "requirements": {
+        "webosRelease": ">=5.0"
+      },
+      "shortDescription": "Cast video and music to your TV",
+      "fullDescriptionUrl": "apps/com.nobunagasepuku.lolcast/full_description.html"
     },
     {
       "id": "com.ecklf.luma",
