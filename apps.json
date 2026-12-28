@@ -1,9 +1,9 @@
 {
   "paging": {
     "page": 1,
-    "count": 78,
+    "count": 77,
     "maxPage": 1,
-    "itemsTotal": 78,
+    "itemsTotal": 77,
     "prevUrl": null,
     "nextUrl": null
   },
@@ -1848,35 +1848,6 @@
       "fullDescriptionUrl": "apps/org.litefin.app/full_description.html"
     },
     {
-      "id": "com.nobunagasepuku.lolcast",
-      "title": "Lolcast",
-      "iconUri": "https://repo.webosbrew.org/apps/icons/com.nobunagasepuku.lolcast.png",
-      "manifestUrl": "https://codeberg.org/nobunaga/LoLCast/releases/download/latest/com.nobunagasepuku.lolcast.manifest.json",
-      "manifest": {
-        "id": "com.nobunagasepuku.lolcast",
-        "version": "0.1.1",
-        "type": "native",
-        "title": "Lolcast",
-        "appDescription": "Receives video and audio cast from VLC",
-        "iconUri": "https://repo.webosbrew.org/apps/icons/com.nobunagasepuku.lolcast.png",
-        "sourceUrl": "https://codeberg.org/nobunaga/LoLCast",
-        "rootRequired": false,
-        "ipkUrl": "https://codeberg.org/nobunaga/LoLCast/releases/download/v0.1.1/com.nobunagasepuku.lolcast_0.1.1_arm.ipk",
-        "ipkHash": {
-          "sha256": "8eb57edf44d154e81d74d17cfd8603e04bf53cee1b075ab34eb532a84fb01ea6"
-        },
-        "ipkSize": 92,
-        "installedSize": 16299688
-      },
-      "pool": "main",
-      "category": "multimedia",
-      "requirements": {
-        "webosRelease": ">=5.0"
-      },
-      "shortDescription": "Cast video and music to your TV",
-      "fullDescriptionUrl": "apps/com.nobunagasepuku.lolcast/full_description.html"
-    },
-    {
       "id": "com.ecklf.luma",
       "title": "Luma",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.ecklf.luma.svg",
@@ -1938,21 +1909,21 @@
       "id": "com.github.afonsojramos.magicmapper",
       "title": "Magic Mapper",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.afonsojramos.magicmapper.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos/releases/download/v2.9.3/com.github.afonsojramos.magicmapper.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos/releases/download/v2.10.0/com.github.afonsojramos.magicmapper.manifest.json",
       "manifest": {
         "appDescription": "Discover, disable, and remap LG Magic Remote buttons from the TV",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.afonsojramos.magicmapper.png",
         "id": "com.github.afonsojramos.magicmapper",
         "ipkHash": {
-          "sha256": "56c9af851a48ede7ef6765aa5907678255850d61527efd0257b8b3e21b0f14e4"
+          "sha256": "36029947d8bd262bf0719a700107344f3c541da97e96d2f77d42448bb94256e9"
         },
-        "ipkUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos/releases/download/v2.9.3/com.github.afonsojramos.magicmapper_2.9.3_arm.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos/releases/download/v2.10.0/com.github.afonsojramos.magicmapper_2.10.0_arm.ipk",
         "rootRequired": true,
         "sourceUrl": "https://ghfast.top/https://github.com/afonsojramos/magic-mapper-webos",
         "title": "Magic Mapper",
         "type": "native",
-        "version": "2.9.3",
-        "ipkSize": 1784418
+        "version": "2.10.0",
+        "ipkSize": 1786750
       },
       "pool": "main",
       "category": "utility",
@@ -1974,7 +1945,7 @@
         }
       ],
       "stats": {
-        "downloads": 1512,
+        "downloads": 1648,
         "stars": 20
       },
       "shortDescription": "Remap LG Magic Remote buttons directly on your TV",
