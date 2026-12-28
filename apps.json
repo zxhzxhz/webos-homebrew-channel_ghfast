@@ -981,20 +981,20 @@
       "id": "com.github.pbalazaar.homeplus",
       "title": "Home+",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.34.0/com.github.pbalazaar.homeplus.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.34.1/com.github.pbalazaar.homeplus.manifest.json",
       "manifest": {
         "id": "com.github.pbalazaar.homeplus",
-        "version": "0.34.0",
+        "version": "0.34.1",
         "type": "native",
         "title": "Home+",
         "appDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
         "sourceUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.34.0/com.github.pbalazaar.homeplus_0.34.0_all.ipk",
-        "ipkSize": 4181496,
+        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.34.1/com.github.pbalazaar.homeplus_0.34.1_all.ipk",
+        "ipkSize": 4181966,
         "ipkHash": {
-          "sha256": "bf1ffaf12fe3306366def69da469f5235fbeb17017d4b571d825983a93e1b607"
+          "sha256": "4e62272a763980204f452ce7cfe7a0523b17735ff1480b8dd3721d09925f9aa1"
         }
       },
       "pool": "main",
@@ -1029,7 +1029,7 @@
         }
       ],
       "stats": {
-        "downloads": 8221,
+        "downloads": 8517,
         "stars": 42
       },
       "shortDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
@@ -1398,21 +1398,21 @@
       "id": "com.cgbeaulieu.immichlite",
       "title": "immich lite",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.cgbeaulieu.immichlite.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/cgbeaulieu/immich-lite/releases/download/v0.3.2/com.cgbeaulieu.immichlite.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/cgbeaulieu/immich-lite/releases/download/v0.3.6/com.cgbeaulieu.immichlite.manifest.json",
       "manifest": {
         "id": "com.cgbeaulieu.immichlite",
-        "version": "0.3.2",
+        "version": "0.3.6",
         "type": "web",
         "title": "immich lite",
         "appDescription": "Your immich photos and videos on older LG TVs (webOS 3 and 4).",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.cgbeaulieu.immichlite.png",
         "sourceUrl": "https://ghfast.top/https://github.com/cgbeaulieu/immich-lite",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/cgbeaulieu/immich-lite/releases/download/v0.3.2/com.cgbeaulieu.immichlite.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/cgbeaulieu/immich-lite/releases/download/v0.3.6/com.cgbeaulieu.immichlite.ipk",
         "ipkHash": {
-          "sha256": "24ae6c6864be94c95dcf75442422bcb4ebd05d8352ad8617ad2863f7f65e5b5e"
+          "sha256": "ab9fbcce6cb395aa39d3735285ac440a38c6c2ee5228b1ba432765d89991918d"
         },
-        "ipkSize": 70488
+        "ipkSize": 72440
       },
       "pool": "main",
       "category": "homemedia",
@@ -1464,7 +1464,7 @@
         }
       ],
       "stats": {
-        "downloads": 497,
+        "downloads": 521,
         "stars": 2
       },
       "shortDescription": "Your immich photos and videos on older LG TVs (webOS 3 and 4).",
@@ -1865,7 +1865,7 @@
         "ipkHash": {
           "sha256": "8eb57edf44d154e81d74d17cfd8603e04bf53cee1b075ab34eb532a84fb01ea6"
         },
-        "ipkSize": 7412214,
+        "ipkSize": 92,
         "installedSize": 16299688
       },
       "pool": "main",
@@ -2189,22 +2189,22 @@
       "id": "com.ocenfin.app",
       "title": "OcenFin",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.ocenfin.app.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.21/com.ocenfin.app.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.27/com.ocenfin.app.manifest.json",
       "manifest": {
         "id": "com.ocenfin.app",
-        "version": "2026.12.21",
+        "version": "2026.12.27",
         "type": "web",
         "title": "OcenFin",
         "appDescription": "Jellyfin client for webOS",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.ocenfin.app.png",
         "sourceUrl": "https://ghfast.top/https://github.com/seluce/OcenFin",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.21/com.ocenfin.app_2026.12.21_all.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.27/com.ocenfin.app_2026.12.27_all.ipk",
         "ipkHash": {
-          "sha256": "be1e73259af4109a84f45e283b56d4d210e45fba08ac0d916ca7fecb3d526ab7"
+          "sha256": "522c1e41c89fdc1c48236f67f35d9230fb7f14d943f815cc414f74fd0c2b34ad"
         },
-        "ipkSize": 2921488,
-        "installedSize": 6006847
+        "ipkSize": 2729328,
+        "installedSize": 5755542
       },
       "pool": "main",
       "category": "homemedia",
@@ -2268,7 +2268,7 @@
         }
       ],
       "stats": {
-        "downloads": 4419,
+        "downloads": 4454,
         "stars": 33
       },
       "shortDescription": "Jellyfin client for webOS",
