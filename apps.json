@@ -413,20 +413,20 @@
       "id": "org.webosbrew.cccbib",
       "title": "CCCBib",
       "iconUri": "https://repo.webosbrew.org/apps/icons/org.webosbrew.cccbib.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/volkovmqx/cccbib/releases/download/v1.2.2/org.webosbrew.cccbib.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/volkovmqx/cccbib/releases/download/v1.2.3/org.webosbrew.cccbib.manifest.json",
       "manifest": {
         "id": "org.webosbrew.cccbib",
-        "version": "1.2.1",
+        "version": "1.2.3",
         "type": "web",
         "title": "CCCBib",
         "appDescription": "media.ccc.de library application (EXPERIMENTAL)",
         "iconUri": "https://repo.webosbrew.org/apps/icons/org.webosbrew.cccbib.png",
         "sourceUrl": "https://ghfast.top/https://github.com/volkovmqx/cccbib",
-        "ipkUrl": "https://ghfast.top/https://github.com/volkovmqx/cccbib/releases/download/v1.2.1/org.webosbrew.cccbib_1.2.1_all.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/volkovmqx/cccbib/releases/download/v1.2.3/org.webosbrew.cccbib_1.2.3_all.ipk",
         "ipkHash": {
-          "sha256": "892aa77b63c3ad8351864edfa423a6ef5376747e1b8b7fa59e19fb212fc80f93"
+          "sha256": "779ea3aac8cbd9d255ffe1a9681049fee5ae497983711c21eb70a1271c4fb730"
         },
-        "ipkSize": 961954
+        "ipkSize": 962696
       },
       "pool": "main",
       "category": "streaming",
@@ -448,7 +448,7 @@
         }
       ],
       "stats": {
-        "downloads": 23882,
+        "downloads": 23910,
         "stars": 20
       },
       "shortDescription": "media.ccc.de library application (EXPERIMENTAL)",
@@ -813,20 +813,20 @@
       "id": "io.github.josippapez.dtsenabler",
       "title": "DTS Enabler",
       "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.josippapez.dtsenabler.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.124.4/io.github.josippapez.dtsenabler.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.126.0/io.github.josippapez.dtsenabler.manifest.json",
       "manifest": {
         "id": "io.github.josippapez.dtsenabler",
-        "version": "2.124.4",
+        "version": "2.126.0",
         "type": "web",
         "title": "DTS Enabler",
         "appDescription": "Restores DTS and Dolby TrueHD sound on rooted LG TVs with webOS 25 or 26 firmware, in MKV, MP4, TS and M2TS. Also restores DTS on OLED A1, C1 and G1 (webOS 6) and OLED CX (webOS 5), with TrueHD as an experimental switch. On OLED C2, G2 and CS with webOS 22 to 24 firmware it offers experimental DTS, where LG's files match a TV the app knows, with TrueHD and 5.1 to an eARC receiver as experimental switches not tested on a TV yet. Needs root and the Homebrew Channel.",
         "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.josippapez.dtsenabler.png",
         "sourceUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.124.4/io.github.josippapez.dtsenabler_2.124.4_all.ipk",
-        "ipkSize": 40775298,
+        "ipkUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.126.0/io.github.josippapez.dtsenabler_2.126.0_all.ipk",
+        "ipkSize": 9889326,
         "ipkHash": {
-          "sha256": "cb47d348462366a3cc2c644ca3f9534281208576f1e649e74be3e26f708a4940"
+          "sha256": "a1738b7b61a98c66a9d89664d2444376facb46e77e741e02b4db7c5f365cb92f"
         }
       },
       "pool": "main",
@@ -855,8 +855,8 @@
         }
       ],
       "stats": {
-        "downloads": 6504,
-        "stars": 141
+        "downloads": 7055,
+        "stars": 143
       },
       "shortDescription": "DTS and Dolby TrueHD sound on rooted LG TVs whose firmware can't play it",
       "fullDescriptionUrl": "apps/io.github.josippapez.dtsenabler/full_description.html"
@@ -1791,21 +1791,21 @@
       "id": "ooo.lew.lifesgoodwithoutspying",
       "title": "Life's Good Without Spying",
       "iconUri": "https://repo.webosbrew.org/apps/icons/ooo.lew.lifesgoodwithoutspying.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/lewisdoesstuff/lifesgoodwithoutspying/releases/download/v0.12.5/ooo.lew.lifesgoodwithoutspying.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/lewisdoesstuff/lifesgoodwithoutspying/releases/download/v0.12.6/ooo.lew.lifesgoodwithoutspying.manifest.json",
       "manifest": {
         "id": "ooo.lew.lifesgoodwithoutspying",
-        "version": "0.12.5",
+        "version": "0.12.6",
         "type": "web",
         "title": "Life's Good Without Spying",
         "appDescription": "Switches off LG TV surveillance: ad delivery, ACR and always-on voice capture.",
         "iconUri": "https://repo.webosbrew.org/apps/icons/ooo.lew.lifesgoodwithoutspying.png",
         "sourceUrl": "https://ghfast.top/https://github.com/lewisdoesstuff/lifesgoodwithoutspying",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/lewisdoesstuff/lifesgoodwithoutspying/releases/download/v0.12.5/ooo.lew.lifesgoodwithoutspying.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/lewisdoesstuff/lifesgoodwithoutspying/releases/download/v0.12.6/ooo.lew.lifesgoodwithoutspying.ipk",
         "ipkHash": {
-          "sha256": "a866b9ae7d0eb957ec08616d5a72132fcd47b3d812fafefc191aa35160727eca"
+          "sha256": "a5648b030e79e3cf3d7afdc16d8a7abc1a6c5116168f3363703fadb6f94339e9"
         },
-        "ipkSize": 152848
+        "ipkSize": 154698
       },
       "pool": "main",
       "category": "system",
@@ -1821,7 +1821,7 @@
         }
       ],
       "stats": {
-        "downloads": 30110,
+        "downloads": 30314,
         "stars": 181
       },
       "shortDescription": "Switches off LG TV surveillance: ad delivery, ACR and always-on voice capture.",
@@ -1885,7 +1885,7 @@
         "ipkHash": {
           "sha256": "8eb57edf44d154e81d74d17cfd8603e04bf53cee1b075ab34eb532a84fb01ea6"
         },
-        "ipkSize": 7412214,
+        "ipkSize": 92,
         "installedSize": 16299688
       },
       "pool": "main",
