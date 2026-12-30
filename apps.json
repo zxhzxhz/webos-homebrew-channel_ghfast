@@ -813,20 +813,20 @@
       "id": "io.github.josippapez.dtsenabler",
       "title": "DTS Enabler",
       "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.josippapez.dtsenabler.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.123.3/io.github.josippapez.dtsenabler.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.124.2/io.github.josippapez.dtsenabler.manifest.json",
       "manifest": {
         "id": "io.github.josippapez.dtsenabler",
-        "version": "2.123.3",
+        "version": "2.124.2",
         "type": "web",
         "title": "DTS Enabler",
         "appDescription": "Restores DTS and Dolby TrueHD sound on rooted LG TVs with webOS 25 or 26 firmware, in MKV, MP4, TS and M2TS. Also restores DTS on OLED A1, C1 and G1 (webOS 6) and OLED CX (webOS 5), with TrueHD as an experimental switch. On OLED C2, G2 and CS with webOS 22 to 24 firmware it offers experimental DTS, where LG's files match a TV the app knows, with TrueHD and 5.1 to an eARC receiver as experimental switches not tested on a TV yet. Needs root and the Homebrew Channel.",
         "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.josippapez.dtsenabler.png",
         "sourceUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.123.3/io.github.josippapez.dtsenabler_2.123.3_all.ipk",
-        "ipkSize": 40755426,
+        "ipkUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.124.2/io.github.josippapez.dtsenabler_2.124.2_all.ipk",
+        "ipkSize": 40773518,
         "ipkHash": {
-          "sha256": "ba421f686cd244972dab76a4972d8d65eddeb7c8a2658743fcc47a79d19a989b"
+          "sha256": "6013a87bd24062bf19965eae65e4591d5eade5068d2985e7b5598ec6ce205bd0"
         }
       },
       "pool": "main",
@@ -855,8 +855,8 @@
         }
       ],
       "stats": {
-        "downloads": 6013,
-        "stars": 138
+        "downloads": 6138,
+        "stars": 139
       },
       "shortDescription": "DTS and Dolby TrueHD sound on rooted LG TVs whose firmware can't play it",
       "fullDescriptionUrl": "apps/io.github.josippapez.dtsenabler/full_description.html"
@@ -1001,20 +1001,20 @@
       "id": "com.github.pbalazaar.homeplus",
       "title": "Home+",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.34.1/com.github.pbalazaar.homeplus.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.35.1/com.github.pbalazaar.homeplus.manifest.json",
       "manifest": {
         "id": "com.github.pbalazaar.homeplus",
-        "version": "0.34.1",
+        "version": "0.35.1",
         "type": "native",
         "title": "Home+",
         "appDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
         "sourceUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.34.1/com.github.pbalazaar.homeplus_0.34.1_all.ipk",
-        "ipkSize": 4181966,
+        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.35.1/com.github.pbalazaar.homeplus_0.35.1_all.ipk",
+        "ipkSize": 4191288,
         "ipkHash": {
-          "sha256": "4e62272a763980204f452ce7cfe7a0523b17735ff1480b8dd3721d09925f9aa1"
+          "sha256": "1fb99d2af1274400528fc06a5b690be4883436221e6c0b1f94cea900667af866"
         }
       },
       "pool": "main",
@@ -1049,7 +1049,7 @@
         }
       ],
       "stats": {
-        "downloads": 9183,
+        "downloads": 9331,
         "stars": 44
       },
       "shortDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
@@ -1900,21 +1900,21 @@
       "id": "com.ecklf.luma",
       "title": "Luma",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.ecklf.luma.svg",
-      "manifestUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma/releases/download/v3.28.0/com.ecklf.luma.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma/releases/download/v3.29.0/com.ecklf.luma.manifest.json",
       "manifest": {
         "id": "com.ecklf.luma",
-        "version": "3.28.0",
+        "version": "3.29.0",
         "type": "native",
         "title": "Luma",
         "appDescription": "A remote-first native webOS launcher.",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.ecklf.luma.svg",
         "sourceUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma/releases/download/v3.28.0/com.ecklf.luma_3.28.0_arm.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/ecklf/lg-luma/releases/download/v3.29.0/com.ecklf.luma_3.29.0_arm.ipk",
         "ipkHash": {
-          "sha256": "0e918ad0114836a85dd2e6bb93f4c348d17003e20106c166215fec7a7b6a3c86"
+          "sha256": "4105491dba113db3f4cd4afb7f12028e7f8fc922331fd16aa37017a3972218db"
         },
-        "ipkSize": 19592702
+        "ipkSize": 20022892
       },
       "pool": "main",
       "category": "launcher",
@@ -1948,8 +1948,8 @@
         }
       ],
       "stats": {
-        "downloads": 27143,
-        "stars": 573
+        "downloads": 27529,
+        "stars": 575
       },
       "shortDescription": "A remote-first native launcher for rooted LG webOS TVs.",
       "fullDescriptionUrl": "apps/com.ecklf.luma/full_description.html"
