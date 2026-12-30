@@ -1133,21 +1133,21 @@
       "id": "com.renjfk.hotaru",
       "title": "Hotaru",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.renjfk.hotaru.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/renjfk/hotaru-webos/releases/download/v0.4.0/com.renjfk.hotaru.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/renjfk/hotaru-webos/releases/download/v0.5.0/com.renjfk.hotaru.manifest.json",
       "manifest": {
         "id": "com.renjfk.hotaru",
-        "version": "0.4.0",
+        "version": "0.5.0",
         "type": "native",
         "title": "Hotaru",
         "appDescription": "PlayStation Remote Play for LG webOS",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.renjfk.hotaru.png",
         "sourceUrl": "https://ghfast.top/https://github.com/renjfk/hotaru-webos",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/renjfk/hotaru-webos/releases/download/v0.4.0/com.renjfk.hotaru_0.4.0_arm.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/renjfk/hotaru-webos/releases/download/v0.5.0/com.renjfk.hotaru_0.5.0_arm.ipk",
         "ipkHash": {
-          "sha256": "64c941ab8ab9179cd4e4a67b1a18488c626167272e4e03103ec36d74464da80b"
+          "sha256": "2b8a1f0f6e95a483a18e78957e8013d64b66a405acf8e7a3e26c5c590c8417db"
         },
-        "ipkSize": 3715008
+        "ipkSize": 3807946
       },
       "pool": "main",
       "category": "game",
@@ -1200,7 +1200,7 @@
         }
       ],
       "stats": {
-        "downloads": 1519,
+        "downloads": 1560,
         "stars": 33
       },
       "shortDescription": "PlayStation Remote Play for LG webOS TVs",
