@@ -949,21 +949,21 @@
       "id": "org.webosbrew.homechooser",
       "title": "Home Chooser",
       "iconUri": "https://repo.webosbrew.org/apps/icons/org.webosbrew.homechooser.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/webosbrew/home-chooser/releases/download/v0.3.1/org.webosbrew.homechooser.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/webosbrew/home-chooser/releases/download/v0.3.2/org.webosbrew.homechooser.manifest.json",
       "manifest": {
         "id": "org.webosbrew.homechooser",
-        "version": "0.3.1",
+        "version": "0.3.2",
         "type": "web",
         "title": "Home Chooser",
         "appDescription": "Choose which app opens when you press Home",
         "iconUri": "https://repo.webosbrew.org/apps/icons/org.webosbrew.homechooser.png",
         "sourceUrl": "https://ghfast.top/https://github.com/webosbrew/home-chooser",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/webosbrew/home-chooser/releases/download/v0.3.1/org.webosbrew.homechooser_0.3.1_arm.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/webosbrew/home-chooser/releases/download/v0.3.2/org.webosbrew.homechooser_0.3.2_arm.ipk",
         "ipkHash": {
-          "sha256": "a00259981f80c313b08ae8113625b7111e606faf9657bfb60e857a31e62c5899"
+          "sha256": "0dc015f1436b9386dd6acbe98169610d30cb673b849f800924687a273c9ef730"
         },
-        "ipkSize": 532128
+        "ipkSize": 533658
       },
       "pool": "main",
       "category": "launcher",
@@ -991,7 +991,7 @@
         }
       ],
       "stats": {
-        "downloads": 12235,
+        "downloads": 12564,
         "stars": 21
       },
       "shortDescription": "Choose which app opens when you press Home",
@@ -1001,20 +1001,20 @@
       "id": "com.github.pbalazaar.homeplus",
       "title": "Home+",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.35.1/com.github.pbalazaar.homeplus.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.36.0/com.github.pbalazaar.homeplus.manifest.json",
       "manifest": {
         "id": "com.github.pbalazaar.homeplus",
-        "version": "0.35.1",
+        "version": "0.36.0",
         "type": "native",
         "title": "Home+",
         "appDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.github.pbalazaar.homeplus.png",
         "sourceUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.35.1/com.github.pbalazaar.homeplus_0.35.1_all.ipk",
-        "ipkSize": 4191288,
+        "ipkUrl": "https://ghfast.top/https://github.com/pbalazaar/home-plus/releases/download/v0.36.0/com.github.pbalazaar.homeplus_0.36.0_all.ipk",
+        "ipkSize": 4227548,
         "ipkHash": {
-          "sha256": "1fb99d2af1274400528fc06a5b690be4883436221e6c0b1f94cea900667af866"
+          "sha256": "eacb21bd8854c3d021eaa4064e738729e16cf863da3fe11cc02196e6b18df38f"
         }
       },
       "pool": "main",
@@ -1049,8 +1049,8 @@
         }
       ],
       "stats": {
-        "downloads": 9561,
-        "stars": 46
+        "downloads": 9887,
+        "stars": 48
       },
       "shortDescription": "A tvOS-style home screen for rooted LG TVs, in a Liquid Glass look",
       "fullDescriptionUrl": "apps/com.github.pbalazaar.homeplus/full_description.html"
@@ -1885,7 +1885,7 @@
         "ipkHash": {
           "sha256": "8eb57edf44d154e81d74d17cfd8603e04bf53cee1b075ab34eb532a84fb01ea6"
         },
-        "ipkSize": 92,
+        "ipkSize": 7412214,
         "installedSize": 16299688
       },
       "pool": "main",
@@ -2479,22 +2479,22 @@
       "id": "com.beb.plxnative",
       "title": "P\u0142y\u0144",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.beb.plxnative.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/plyn-tv/plyn/releases/download/v0.11.0/com.beb.plxnative.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/plyn-tv/plyn/releases/download/v0.11.1/com.beb.plxnative.manifest.json",
       "manifest": {
         "id": "com.beb.plxnative",
-        "version": "0.11.0",
+        "version": "0.11.1",
         "type": "native",
         "title": "Plyn",
         "appDescription": "Unofficial native client for Plex - not affiliated with Plex",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.beb.plxnative.png",
         "sourceUrl": "https://ghfast.top/https://github.com/plyn-tv/plyn",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/plyn-tv/plyn/releases/download/v0.11.0/com.beb.plxnative_0.11.0_arm.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/plyn-tv/plyn/releases/download/v0.11.1/com.beb.plxnative_0.11.1_arm.ipk",
         "ipkHash": {
-          "sha256": "1e893aebd41e82f39be6d1a59c4b83b5ea2e593a9080fd8cdb39a72111bf0f01"
+          "sha256": "52b045c7105e2418282646191d68be4c695bc59f62bd4a8b81a96ab93aba010d"
         },
-        "ipkSize": 24481346,
-        "installedSize": 46084
+        "ipkSize": 24500380,
+        "installedSize": 46125
       },
       "pool": "main",
       "category": "homemedia",
@@ -2529,8 +2529,8 @@
         }
       ],
       "stats": {
-        "downloads": 19976,
-        "stars": 1377
+        "downloads": 20154,
+        "stars": 1381
       },
       "shortDescription": "A fast, native Plex client for LG webOS TVs \u2014 no browser",
       "fullDescriptionUrl": "apps/com.beb.plxnative/full_description.html"
