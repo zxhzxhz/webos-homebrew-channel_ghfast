@@ -813,20 +813,20 @@
       "id": "io.github.josippapez.dtsenabler",
       "title": "DTS Enabler",
       "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.josippapez.dtsenabler.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.126.0/io.github.josippapez.dtsenabler.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.128.0/io.github.josippapez.dtsenabler.manifest.json",
       "manifest": {
         "id": "io.github.josippapez.dtsenabler",
-        "version": "2.126.0",
+        "version": "2.128.0",
         "type": "web",
         "title": "DTS Enabler",
         "appDescription": "Restores DTS and Dolby TrueHD sound on rooted LG TVs with webOS 25 or 26 firmware, in MKV, MP4, TS and M2TS. Also restores DTS on OLED A1, C1 and G1 (webOS 6) and OLED CX (webOS 5), with TrueHD as an experimental switch. On OLED C2, G2 and CS with webOS 22 to 24 firmware it offers experimental DTS, where LG's files match a TV the app knows, with TrueHD and 5.1 to an eARC receiver as experimental switches not tested on a TV yet. Needs root and the Homebrew Channel.",
         "iconUri": "https://repo.webosbrew.org/apps/icons/io.github.josippapez.dtsenabler.png",
         "sourceUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus",
         "rootRequired": true,
-        "ipkUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.126.0/io.github.josippapez.dtsenabler_2.126.0_all.ipk",
-        "ipkSize": 9889326,
+        "ipkUrl": "https://ghfast.top/https://github.com/josippapez/dts_restore_plus/releases/download/webos25-2.128.0/io.github.josippapez.dtsenabler_2.128.0_all.ipk",
+        "ipkSize": 10385038,
         "ipkHash": {
-          "sha256": "a1738b7b61a98c66a9d89664d2444376facb46e77e741e02b4db7c5f365cb92f"
+          "sha256": "4a7a171784eacedc5598afe5775515003a51c02745c7db2f62426dec7531c70e"
         }
       },
       "pool": "main",
@@ -855,8 +855,8 @@
         }
       ],
       "stats": {
-        "downloads": 7077,
-        "stars": 144
+        "downloads": 7742,
+        "stars": 147
       },
       "shortDescription": "DTS and Dolby TrueHD sound on rooted LG TVs whose firmware can't play it",
       "fullDescriptionUrl": "apps/io.github.josippapez.dtsenabler/full_description.html"
@@ -2209,22 +2209,22 @@
       "id": "com.ocenfin.app",
       "title": "OcenFin",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.ocenfin.app.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.27/com.ocenfin.app.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.31/com.ocenfin.app.manifest.json",
       "manifest": {
         "id": "com.ocenfin.app",
-        "version": "2026.12.27",
+        "version": "2026.12.31",
         "type": "web",
         "title": "OcenFin",
         "appDescription": "Jellyfin client for webOS",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.ocenfin.app.png",
         "sourceUrl": "https://ghfast.top/https://github.com/seluce/OcenFin",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.27/com.ocenfin.app_2026.12.27_all.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/seluce/OcenFin/releases/download/2026.12.31/com.ocenfin.app_2026.12.31_all.ipk",
         "ipkHash": {
-          "sha256": "522c1e41c89fdc1c48236f67f35d9230fb7f14d943f815cc414f74fd0c2b34ad"
+          "sha256": "e47ffb0d7260560a37f8eeaccb48d1ebeb22d7374ec2ba4d17b3d65f85fc26e5"
         },
-        "ipkSize": 2729328,
-        "installedSize": 5755542
+        "ipkSize": 2045170,
+        "installedSize": 4640211
       },
       "pool": "main",
       "category": "homemedia",
@@ -2288,7 +2288,7 @@
         }
       ],
       "stats": {
-        "downloads": 4734,
+        "downloads": 4760,
         "stars": 33
       },
       "shortDescription": "Jellyfin client for webOS",
