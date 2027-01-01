@@ -294,21 +294,21 @@
       "id": "com.biliwebos.app",
       "title": "BiliTV",
       "iconUri": "https://repo.webosbrew.org/apps/icons/com.biliwebos.app.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/asdf17128/bili-webos/releases/download/v2.9.0/com.biliwebos.app.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/asdf17128/bili-webos/releases/download/v2.10.0/com.biliwebos.app.manifest.json",
       "manifest": {
         "id": "com.biliwebos.app",
-        "version": "2.9.0",
+        "version": "2.10.0",
         "type": "web",
         "title": "BiliTV",
         "appDescription": "Bilibili client for webOS TV",
         "iconUri": "https://repo.webosbrew.org/apps/icons/com.biliwebos.app.png",
         "sourceUrl": "https://ghfast.top/https://github.com/asdf17128/bili-webos",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/asdf17128/bili-webos/releases/download/v2.9.0/com.biliwebos.app_2.9.0_all.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/asdf17128/bili-webos/releases/download/v2.10.0/com.biliwebos.app_2.10.0_all.ipk",
         "ipkHash": {
-          "sha256": "3f2f90187b7fc7a34ae11b4389f65989d24a07a3326e4747d05d4a7b1310650f"
+          "sha256": "c264d366ec17a5e6330fe728dd948e5a3c93d1809e2be48c3c45c5c19339fc52"
         },
-        "ipkSize": 773852
+        "ipkSize": 777146
       },
       "pool": "main",
       "category": "streaming",
@@ -342,7 +342,7 @@
         }
       ],
       "stats": {
-        "downloads": 19000,
+        "downloads": 19097,
         "stars": 179
       },
       "shortDescription": "Bilibili client for webOS TV",
@@ -2420,22 +2420,22 @@
       "id": "io.unom.punktfunk.client-webos",
       "title": "Punktfunk",
       "iconUri": "https://repo.webosbrew.org/apps/icons/io.unom.punktfunk.client-webos.png",
-      "manifestUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos/releases/download/0.29.0/io.unom.punktfunk.client-webos.manifest.json",
+      "manifestUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos/releases/download/0.30.0/io.unom.punktfunk.client-webos.manifest.json",
       "manifest": {
         "id": "io.unom.punktfunk.client-webos",
-        "version": "0.29.0",
+        "version": "0.30.0",
         "type": "native",
         "title": "Punktfunk",
         "appDescription": "Punktfunk \u2014 low-latency desktop/game streaming client",
         "iconUri": "https://repo.webosbrew.org/apps/icons/io.unom.punktfunk.client-webos.png",
         "sourceUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos",
         "rootRequired": false,
-        "ipkUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos/releases/download/0.29.0/io.unom.punktfunk.client-webos_0.29.0_arm.ipk",
+        "ipkUrl": "https://ghfast.top/https://github.com/punktfunk/client-webos/releases/download/0.30.0/io.unom.punktfunk.client-webos_0.30.0_arm.ipk",
         "ipkHash": {
-          "sha256": "20b4d9fcef255e51b73ae51dac63bf5151bb88dfe2524fea53f67cb2c8395bfc"
+          "sha256": "40faab8c99c65f2ade7b54cfd3d2315e6ffe8333923bdc17d534a5e39aca6139"
         },
-        "ipkSize": 11553018,
-        "installedSize": 22424020
+        "ipkSize": 18419992,
+        "installedSize": 31543596
       },
       "pool": "main",
       "category": "game",
@@ -2469,8 +2469,8 @@
         }
       ],
       "stats": {
-        "downloads": 7287,
-        "stars": 49
+        "downloads": 7334,
+        "stars": 51
       },
       "shortDescription": "Punktfunk \u2014 low-latency desktop/game streaming client",
       "fullDescriptionUrl": "apps/io.unom.punktfunk.client-webos/full_description.html"
